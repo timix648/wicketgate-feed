@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-28T18:05:33.816Z",
+  "updatedAt": "2026-11-28T18:11:11.118Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 21425,
-    "consumed": 21419,
-    "oldestPendingHeight": 10923611
+    "head": 21444,
+    "consumed": 21444,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -28144,7 +28144,7 @@
     },
     {
       "index": 1963,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 21191,
       "inboxEnd": 21192,
       "submittedTime": 1795885568,
@@ -28158,7 +28158,7 @@
     },
     {
       "index": 1964,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 21192,
       "inboxEnd": 21214,
       "submittedTime": 1795885854,
@@ -28428,6 +28428,34 @@
       "inboxStart": 21418,
       "inboxEnd": 21419,
       "submittedTime": 1795889058,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1984,
+      "status": "submitted",
+      "inboxStart": 21419,
+      "inboxEnd": 21443,
+      "submittedTime": 1795889349,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1985,
+      "status": "submitted",
+      "inboxStart": 21443,
+      "inboxEnd": 21444,
+      "submittedTime": 1795889448,
       "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
       "withdrawalsRoot": "0x",
       "verdict": "match",
