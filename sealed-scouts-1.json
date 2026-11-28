@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-28T16:27:49.579Z",
+  "updatedAt": "2026-11-28T16:32:45.180Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 21042,
-    "consumed": 21042,
+    "head": 21066,
+    "consumed": 21066,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -27640,7 +27640,7 @@
     },
     {
       "index": 1927,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 20792,
       "inboxEnd": 20816,
       "submittedTime": 1795879667,
@@ -27654,7 +27654,7 @@
     },
     {
       "index": 1928,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 20816,
       "inboxEnd": 20817,
       "submittedTime": 1795879765,
@@ -27952,6 +27952,34 @@
       "inboxStart": 21041,
       "inboxEnd": 21042,
       "submittedTime": 1795883242,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1950,
+      "status": "submitted",
+      "inboxStart": 21042,
+      "inboxEnd": 21064,
+      "submittedTime": 1795883526,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1951,
+      "status": "submitted",
+      "inboxStart": 21064,
+      "inboxEnd": 21066,
+      "submittedTime": 1795883540,
       "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
       "withdrawalsRoot": "0x",
       "verdict": "match",
