@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-28T15:38:03.158Z",
+  "updatedAt": "2026-11-28T15:42:55.024Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 20851,
-    "consumed": 20842,
-    "oldestPendingHeight": 10917402
+    "head": 20873,
+    "consumed": 20867,
+    "oldestPendingHeight": 10917672
   },
   "accounts": [
     {
@@ -27360,7 +27360,7 @@
     },
     {
       "index": 1907,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 20597,
       "inboxEnd": 20615,
       "submittedTime": 1795876687,
@@ -27374,7 +27374,7 @@
     },
     {
       "index": 1908,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 20615,
       "inboxEnd": 20621,
       "submittedTime": 1795876703,
@@ -27388,7 +27388,7 @@
     },
     {
       "index": 1909,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 20621,
       "inboxEnd": 20622,
       "submittedTime": 1795876799,
@@ -27686,6 +27686,34 @@
       "inboxStart": 20841,
       "inboxEnd": 20842,
       "submittedTime": 1795880153,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1931,
+      "status": "submitted",
+      "inboxStart": 20842,
+      "inboxEnd": 20866,
+      "submittedTime": 1795880436,
+      "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 1932,
+      "status": "submitted",
+      "inboxStart": 20866,
+      "inboxEnd": 20867,
+      "submittedTime": 1795880538,
       "stateRoot": "0x1b06a7cb2b5a8b021bbdd3cc49bb020df3f522a8df0222bea75cbadf68705f3a",
       "withdrawalsRoot": "0x",
       "verdict": "match",
