@@ -10,20 +10,20 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-28T16:42:25.103Z",
+  "updatedAt": "2026-11-28T16:47:01.620Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 73,
-    "consumed": 70,
-    "oldestPendingHeight": 10918972
+    "head": 74,
+    "consumed": 74,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
       "id": "0x10605a2b08d6452246aef6acb2a77da0cbddd865567e981b901cae9f310fc050",
-      "balance": "3800000",
-      "nonce": 6
+      "balance": "2800000",
+      "nonce": 7
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
@@ -32,7 +32,7 @@
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
-      "balance": "42500000",
+      "balance": "43500000",
       "nonce": 1
     },
     {
@@ -227,6 +227,35 @@
         "pqVerified": true,
         "tier": "pqc"
       },
+      "pool": null
+    },
+    {
+      "index": 8,
+      "status": "submitted",
+      "inboxStart": 70,
+      "inboxEnd": 74,
+      "submittedTime": 1795884390,
+      "stateRoot": "0xf5ec63934fd732b7fd958e945bbcbdab76b7b7e1ddbeb6b99b7a8f06c06cbcbc",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "33580F774C2D25EE9D45D12441930B5D9A996979E820AB6C513CFCA56CEC0D5B",
+        "height": 10920350,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "replacedSubmissions": [
+        {
+          "tx": "9715461D9B5CF029A1A47D5737BEF96BDD72539350D5758AAACA092A940F81B4",
+          "height": 10920328,
+          "signer": "qor1y7w5khdt75u8cfp5ahhy7aavhxem5u8gqed6wc",
+          "pqVerified": true,
+          "tier": "pqc"
+        }
+      ],
       "pool": null
     }
   ]
