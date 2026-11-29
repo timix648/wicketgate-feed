@@ -10,20 +10,20 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-29T18:26:16.049Z",
+  "updatedAt": "2026-11-29T18:32:02.007Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 1431,
-    "consumed": 1415,
-    "oldestPendingHeight": 10983499
+    "head": 1453,
+    "consumed": 1453,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
       "id": "0x10605a2b08d6452246aef6acb2a77da0cbddd865567e981b901cae9f310fc050",
-      "balance": "69050000",
-      "nonce": 38
+      "balance": "82250000",
+      "nonce": 39
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
@@ -32,43 +32,43 @@
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "46260000",
-      "nonce": 1
-    },
-    {
-      "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
-      "balance": "81140000",
-      "nonce": 31
-    },
-    {
-      "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
-      "balance": "3250000",
+      "balance": "45990000",
       "nonce": 2
     },
     {
+      "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
+      "balance": "86730000",
+      "nonce": 33
+    },
+    {
+      "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
+      "balance": "10350000",
+      "nonce": 5
+    },
+    {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "55580000",
-      "nonce": 13
+      "balance": "52120000",
+      "nonce": 16
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "8660000",
+      "balance": "17380000",
       "nonce": 5
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
-      "balance": "4750000",
-      "nonce": 1
+      "balance": "2550000",
+      "nonce": 3
     },
     {
       "id": "0xee5d1ef46a88ff861dcf1509bfac03aefd26185287d07fcc8a7467603c42619a",
-      "balance": "1000000",
-      "nonce": 1
+      "balance": "1010000",
+      "nonce": 3
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
-      "balance": "42810000",
-      "nonce": 51
+      "balance": "29840000",
+      "nonce": 57
     }
   ],
   "batches": [
@@ -2584,6 +2584,46 @@
         "tx": "F6C24F268A7CDCD1D24F27BF9F9C9928D77129D7BDB9F4BAF0A6A26378616CB3",
         "height": 10983457,
         "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 86,
+      "status": "submitted",
+      "inboxStart": 1415,
+      "inboxEnd": 1452,
+      "submittedTime": 1795976920,
+      "stateRoot": "0xc0e6c89ce43a32d13ae5e92e66a1fe6fd449f5cf6f1452fe1843b0b2eed6496f",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "9E9C9A79C52F7D2991DE58CD95619D55790B3017606F226DE71878AD142535B8",
+        "height": 10983794,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 87,
+      "status": "submitted",
+      "inboxStart": 1452,
+      "inboxEnd": 1453,
+      "submittedTime": 1795977045,
+      "stateRoot": "0xd64faa4de822a95c6b800a0a9989553225da4d6ec341f838f1c7a816374e37dc",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "7D3D338DB732D1BD9C07E933207CDADEFE34F2C9651000266126E89F56EB91EF",
+        "height": 10983852,
+        "signer": "qor1y7w5khdt75u8cfp5ahhy7aavhxem5u8gqed6wc",
         "pqVerified": true,
         "tier": "pqc"
       },
