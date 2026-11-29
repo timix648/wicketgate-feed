@@ -1,19 +1,15 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-11-29T20:24:45.467Z",
-  "batches": 56,
-  "receipts": 56,
-  "valid": 54,
+  "generatedAt": "2026-11-29T20:59:44.994Z",
+  "batches": 58,
+  "receipts": 58,
+  "valid": 57,
   "rows": [
     {
       "batch": 0,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "07f5775eeac55a01b3c0cd01887c9faccce37af2c0607d2aad0af1557bb390ad",
-      "anchorHeight": 10195387,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-0.json"
+      "valid": false,
+      "error": "terminated"
     },
     {
       "batch": 1,
@@ -118,8 +114,12 @@
     {
       "batch": 11,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "d35558ac594c907bd63c52a6cbbd57f2e186b98e6bfa3dc3c9984bc1b538e4bf",
+      "anchorHeight": 10334466,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-11.json"
     },
     {
       "batch": 12,
@@ -424,8 +424,8 @@
     {
       "batch": 42,
       "status": "finalized",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "9a36ff9a07b8e5030290e88af1e49c5d0f8d8544326c7284d2eee48b318c1f81",
       "anchorHeight": 10932723,
       "algorithm": "ML-DSA-87",
@@ -560,6 +560,26 @@
       "anchorHeight": 10978242,
       "algorithm": "ML-DSA-87",
       "file": "batch-55.json"
+    },
+    {
+      "batch": 56,
+      "status": "submitted",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "2409a964fa38b11449760d3cc65d4431b548efb98d39be62fb39c13d9d7c8a00",
+      "anchorHeight": 10989157,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-56.json"
+    },
+    {
+      "batch": 57,
+      "status": "submitted",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "85a2314125ada3e97e7df78735f84a21725b09ec0251d69a7bda62c8cda4e397",
+      "anchorHeight": 10989501,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-57.json"
     }
   ]
 }
