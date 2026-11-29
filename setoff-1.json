@@ -10,35 +10,35 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-29T12:41:23.508Z",
+  "updatedAt": "2026-11-29T12:47:56.133Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 924,
-    "consumed": 852,
-    "oldestPendingHeight": 10968049
+    "head": 928,
+    "consumed": 928,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
       "id": "0x10605a2b08d6452246aef6acb2a77da0cbddd865567e981b901cae9f310fc050",
-      "balance": "70530000",
-      "nonce": 29
+      "balance": "73570000",
+      "nonce": 30
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "40",
+      "balance": "42",
       "nonce": 0
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
-      "balance": "70760000",
-      "nonce": 27
+      "balance": "69080000",
+      "nonce": 28
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
-      "balance": "35710000",
-      "nonce": 44
+      "balance": "31350000",
+      "nonce": 46
     }
   ],
   "batches": [
@@ -1735,6 +1735,71 @@
       "submission": {
         "tx": "BE2C043DE74D51A28300294B4A4116F49499770B217107B467454608DE43D849",
         "height": 10968016,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 60,
+      "status": "submitted",
+      "inboxStart": 852,
+      "inboxEnd": 916,
+      "submittedTime": 1795956405,
+      "stateRoot": "0xf854395d2a5bbe0300a64bd9d2365ef6070e23096284b45ba0f67aa75353f293",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "5FDBBAF1F175134170F0C3EEB3A31A1707BAEBA8F371479C4785067A15095FC9",
+        "height": 10969825,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 61,
+      "status": "submitted",
+      "inboxStart": 916,
+      "inboxEnd": 928,
+      "submittedTime": 1795956467,
+      "stateRoot": "0xe6692e07abb04a81c7ef733a0353baa13047c44c87013a889af2a9b2cc42b9a9",
+      "withdrawalsRoot": "0xb2aad99aa100a3855678aae7e3fd66efb4d5986c7b0b55b12e3470e660ac7a78",
+      "verdict": "match",
+      "exitRoot": "0xb0f5bd8b344b20d4862c8de8874cd72254ae746bf1f4242773a10e5fbcf11e64",
+      "withdrawals": [
+        {
+          "index": "40",
+          "recipient": "qor1hzlg85ctzu07v874mwjr0qmgtwtfzqxjz9q4ts",
+          "recipientEvm": "0xb8be83D30B171Fe61Fd5dba43783685B969100D2",
+          "amountUqor": "1000000",
+          "exitProof": [
+            "0xd560934ff45af7580178d0402d1cec04c86789af869fc32db186a99351f9b60f"
+          ],
+          "chainProof": [
+            "0x3cd965aea1ec5eedea0d3af15217a49d3588e37baedbc0ee8db83e7b193e18eb"
+          ]
+        },
+        {
+          "index": "41",
+          "recipient": "qor1jud6h285leqqpy282c5l7su96xrcveuuvutpue",
+          "recipientEvm": "0x971bABA8F4fE400091475629fF4385D18786679C",
+          "amountUqor": "2000000",
+          "exitProof": [
+            "0xbabff89930621318ab416e5417faa572b83447de85928fbb03c917e22b66be08"
+          ],
+          "chainProof": [
+            "0x47d442e7317d97f9615aed893538b0aee9378e4d055167e9d8caa9456d3013ed"
+          ]
+        }
+      ],
+      "submission": {
+        "tx": "1C6FE44C21D5E791BD5D1D972A81D939E3A607D14D9E32117BE9C2CCDB733988",
+        "height": 10969868,
         "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
         "pqVerified": true,
         "tier": "pqc"
