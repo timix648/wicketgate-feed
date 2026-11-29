@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-29T17:41:46.974Z",
+  "updatedAt": "2026-11-29T17:46:58.010Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 1368,
-    "consumed": 1368,
+    "head": 1369,
+    "consumed": 1369,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "41360000",
+      "balance": "42360000",
       "nonce": 1
     },
     {
@@ -47,8 +47,8 @@
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "42060000",
-      "nonce": 9
+      "balance": "41060000",
+      "nonce": 10
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
@@ -2435,6 +2435,35 @@
         "pqVerified": true,
         "tier": "pqc"
       },
+      "pool": null
+    },
+    {
+      "index": 81,
+      "status": "submitted",
+      "inboxStart": 1368,
+      "inboxEnd": 1369,
+      "submittedTime": 1795974373,
+      "stateRoot": "0xe4be315350802a0c36688f4e9092ddffdeab6dd4fab59b6ec1560a49b36ce2c3",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "2E5DFA02870EB623A8CEEC6CC6E6A32375222384B7CBCB4E021DC5A733653C07",
+        "height": 10982057,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "replacedSubmissions": [
+        {
+          "tx": "09DBDEF9E8A6371D4E2B7130AA0ED65735D66B9E25451C0EA34DFD22A8F0A0A1",
+          "height": 10982036,
+          "signer": "qor1y7w5khdt75u8cfp5ahhy7aavhxem5u8gqed6wc",
+          "pqVerified": true,
+          "tier": "pqc"
+        }
+      ],
       "pool": null
     }
   ]
