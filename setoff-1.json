@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-29T18:45:54.913Z",
+  "updatedAt": "2026-11-29T18:52:42.030Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 1475,
-    "consumed": 1453,
-    "oldestPendingHeight": 10984230
+    "head": 1481,
+    "consumed": 1479,
+    "oldestPendingHeight": 10984756
   },
   "accounts": [
     {
@@ -32,8 +32,8 @@
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "45990000",
-      "nonce": 2
+      "balance": "45510000",
+      "nonce": 3
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
@@ -47,13 +47,13 @@
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "52120000",
+      "balance": "58170000",
       "nonce": 16
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "17380000",
-      "nonce": 5
+      "balance": "41810000",
+      "nonce": 6
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
@@ -2439,7 +2439,7 @@
     },
     {
       "index": 81,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 1368,
       "inboxEnd": 1369,
       "submittedTime": 1795974373,
@@ -2468,7 +2468,7 @@
     },
     {
       "index": 82,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 1369,
       "inboxEnd": 1372,
       "submittedTime": 1795974631,
@@ -2627,6 +2627,20 @@
         "pqVerified": true,
         "tier": "pqc"
       },
+      "pool": null
+    },
+    {
+      "index": 88,
+      "status": "submitted",
+      "inboxStart": 1453,
+      "inboxEnd": 1479,
+      "submittedTime": 1795978312,
+      "stateRoot": "0xa303a3c04826b0286cefcefb32118e7a990b570b783c621713e9ce290730823f",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
       "pool": null
     }
   ]
