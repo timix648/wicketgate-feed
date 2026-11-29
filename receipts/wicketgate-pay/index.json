@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-11-29T10:03:22.116Z",
-  "batches": 49,
-  "receipts": 49,
-  "valid": 48,
+  "generatedAt": "2026-11-29T10:36:44.340Z",
+  "batches": 51,
+  "receipts": 51,
+  "valid": 50,
   "rows": [
     {
       "batch": 0,
@@ -188,8 +188,8 @@
     {
       "batch": 18,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "2/6",
       "stateRoot": "a27abe83ae0f45dc6b549cf14d027f56e628dd154b0607989012a22b6108135b",
       "anchorHeight": 10432392,
       "algorithm": "ML-DSA-87",
@@ -388,8 +388,12 @@
     {
       "batch": 38,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "233a285d43c1319e98efe9c115500c5eaff0f177cc731cf027f9582ae70eb701",
+      "anchorHeight": 10805810,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-38.json"
     },
     {
       "batch": 39,
@@ -463,7 +467,7 @@
     },
     {
       "batch": 46,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "54eaa51f369f9740967af23bcc9ae1ac4e8a0e4ab8017e5da76a2f3c52f1462a",
@@ -473,7 +477,7 @@
     },
     {
       "batch": 47,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "ef158d0f3ac9e7e3df569447c13a2ac407c5ddcc837a0c24d6e7a51d0f0ca139",
@@ -490,6 +494,26 @@
       "anchorHeight": 10962898,
       "algorithm": "ML-DSA-87",
       "file": "batch-48.json"
+    },
+    {
+      "batch": 49,
+      "status": "submitted",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "a57ddca077eb6505a700050b9d5f97752b600cd8550110d5518058e452a32732",
+      "anchorHeight": 10963661,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-49.json"
+    },
+    {
+      "batch": 50,
+      "status": "submitted",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "a57ddca077eb6505a700050b9d5f97752b600cd8550110d5518058e452a32732",
+      "anchorHeight": 10963661,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-50.json"
     }
   ]
 }
