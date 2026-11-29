@@ -10,20 +10,20 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-29T13:20:12.643Z",
+  "updatedAt": "2026-11-29T13:27:46.811Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 977,
-    "consumed": 928,
-    "oldestPendingHeight": 10969930
+    "head": 993,
+    "consumed": 978,
+    "oldestPendingHeight": 10971358
   },
   "accounts": [
     {
       "id": "0x10605a2b08d6452246aef6acb2a77da0cbddd865567e981b901cae9f310fc050",
-      "balance": "73570000",
-      "nonce": 30
+      "balance": "72570000",
+      "nonce": 31
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
@@ -32,7 +32,7 @@
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
-      "balance": "69080000",
+      "balance": "70080000",
       "nonce": 28
     },
     {
@@ -1804,6 +1804,35 @@
         "pqVerified": true,
         "tier": "pqc"
       },
+      "pool": null
+    },
+    {
+      "index": 62,
+      "status": "submitted",
+      "inboxStart": 928,
+      "inboxEnd": 978,
+      "submittedTime": 1795958589,
+      "stateRoot": "0xac567e35ff2018cbe38d03ce0b06de1a63dbefb6a9c6d097d0b86da03a15acdd",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "24FC0B95441AE939D1B79764FEDAF14C463A825856C31D75E32CBE9C00379779",
+        "height": 10971313,
+        "signer": "qor1svla8sel903wmht50367j4m6w8xxuy693ys9k5",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "replacedSubmissions": [
+        {
+          "tx": "0EA5B3AD0F0D5F32631F3A86815DB590FCF0C1ED69392BC9A3DF889201AF89A4",
+          "height": 10971279,
+          "signer": "qor1y7w5khdt75u8cfp5ahhy7aavhxem5u8gqed6wc",
+          "pqVerified": true,
+          "tier": "pqc"
+        }
+      ],
       "pool": null
     }
   ]
