@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-11-30T14:57:50.911Z",
+  "updatedAt": "2026-11-30T15:05:22.712Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 158,
-    "consumed": 158,
+    "head": 159,
+    "consumed": 159,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -52,7 +52,7 @@
     },
     {
       "id": "0x6bb3a7bbfff5261cd5c3bff397c8ac219d6ec80667adc6ec9a126d867819c0cb",
-      "balance": "25090000",
+      "balance": "165090000",
       "nonce": 12
     },
     {
@@ -3771,7 +3771,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T13:32:31.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -3783,7 +3783,7 @@
     },
     {
       "index": 69,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 156,
       "inboxEnd": 157,
       "submittedTime": 1796047187,
@@ -3792,7 +3792,6 @@
       "verdict": "match",
       "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "withdrawals": [],
-      "attestationTx": "not-needed: no withdrawals to exit",
       "submission": {
         "tx": "31BD96E8A844F371C2E9A06483433FA58002D944C1DAE9C15748AF33DC99173F",
         "height": 11031924,
@@ -3833,6 +3832,37 @@
       },
       "pool": {
         "batchKey": "0x48d50e21e302020e3d939d74c512f80f00dbf2c2006acf3bfd413ed247e8deef",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
+      }
+    },
+    {
+      "index": 71,
+      "status": "submitted",
+      "inboxStart": 158,
+      "inboxEnd": 159,
+      "submittedTime": 1796050807,
+      "stateRoot": "0xbe004cfb4a80006974980efaf1eeb4f577ab2f388b2a9462ab2db405d06474b3",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "attestationTx": "not-needed: no withdrawals to exit",
+      "submission": {
+        "tx": "77EFE06AD27B7BEC823E58EEEEE11803CC651C327111915EF4D707B3B5F64D50",
+        "height": 11034404,
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0x38b5472662b832e001c958a239b93d84413cd108c5c44be3443139e0e6cd8945",
         "confirmed": false,
         "confirmedAt": null,
         "contested": false,
