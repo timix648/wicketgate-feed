@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T00:06:40.620Z",
+  "updatedAt": "2026-11-30T00:11:13.426Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 28046,
-    "consumed": 28046,
+    "head": 28060,
+    "consumed": 28060,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -36852,7 +36852,7 @@
     },
     {
       "index": 2584,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 27850,
       "inboxEnd": 27857,
       "submittedTime": 1795993637,
@@ -36866,7 +36866,7 @@
     },
     {
       "index": 2585,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 27857,
       "inboxEnd": 27864,
       "submittedTime": 1795993765,
@@ -37234,6 +37234,34 @@
       "inboxStart": 28039,
       "inboxEnd": 28046,
       "submittedTime": 1795997184,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 2612,
+      "status": "submitted",
+      "inboxStart": 28046,
+      "inboxEnd": 28053,
+      "submittedTime": 1795997316,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 2613,
+      "status": "submitted",
+      "inboxStart": 28053,
+      "inboxEnd": 28060,
+      "submittedTime": 1795997444,
       "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
       "withdrawalsRoot": "0x",
       "verdict": "match",
