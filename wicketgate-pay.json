@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-11-30T16:36:26.959Z",
+  "updatedAt": "2026-11-30T16:48:48.087Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
@@ -3918,7 +3918,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T15:06:33.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -3930,7 +3930,7 @@
     },
     {
       "index": 73,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 160,
       "inboxEnd": 162,
       "submittedTime": 1796053126,
@@ -3939,7 +3939,6 @@
       "verdict": "match",
       "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "withdrawals": [],
-      "attestationTx": "not-needed: no withdrawals to exit",
       "submission": {
         "tx": "3B66B4515DD027DF0B8694A65A82674C6F54F32C14D775850E6BF93CFD54EDA2",
         "height": 11035992,
@@ -3961,7 +3960,7 @@
     },
     {
       "index": 74,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 162,
       "inboxEnd": 163,
       "submittedTime": 1796053252,
@@ -3979,7 +3978,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "7F957D7FA3B529238D41B998C80F1022AC9E44CE0D9B33511A555232413BFABD",
         "height": 11036077,
@@ -4004,7 +4002,7 @@
     },
     {
       "index": 75,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 163,
       "inboxEnd": 164,
       "submittedTime": 1796053661,
@@ -4022,7 +4020,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "251EC4574BBCD408FBBA7BE9F06650D2BA8FCAA7900321B62F3769146F859E9F",
         "height": 11036357,
