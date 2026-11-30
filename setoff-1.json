@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T12:51:01.770Z",
+  "updatedAt": "2026-11-30T13:02:46.174Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 2129,
-    "consumed": 2078,
-    "oldestPendingHeight": 11027204
+    "head": 2136,
+    "consumed": 2136,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -27,12 +27,12 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "77",
+      "balance": "79",
       "nonce": 0
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "112000000",
+      "balance": "116730000",
       "nonce": 9
     },
     {
@@ -42,28 +42,28 @@
     },
     {
       "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
-      "balance": "59730000",
-      "nonce": 10
+      "balance": "53800000",
+      "nonce": 13
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "20200000",
-      "nonce": 34
+      "balance": "27770000",
+      "nonce": 35
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "40910000",
-      "nonce": 14
+      "balance": "38420000",
+      "nonce": 15
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
-      "balance": "35720000",
+      "balance": "43570000",
       "nonce": 15
     },
     {
       "id": "0xee5d1ef46a88ff861dcf1509bfac03aefd26185287d07fcc8a7467603c42619a",
-      "balance": "26840000",
-      "nonce": 16
+      "balance": "21110000",
+      "nonce": 18
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
@@ -3108,7 +3108,7 @@
     },
     {
       "index": 106,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 1998,
       "inboxEnd": 2062,
       "submittedTime": 1796040105,
@@ -3153,6 +3153,59 @@
           ],
           "chainProof": [
             "0xb83cbc4030339d63ffce65ac3f01d93a6d4788e38e6a049d8358112aef2e9362"
+          ]
+        }
+      ],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 108,
+      "status": "submitted",
+      "inboxStart": 2078,
+      "inboxEnd": 2134,
+      "submittedTime": 1796043541,
+      "stateRoot": "0x1a0136f5745d0ab7c4d22d8b4be1a5f97ad2d5a6b8a9b21b88fbd891a71aeccf",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 109,
+      "status": "submitted",
+      "inboxStart": 2134,
+      "inboxEnd": 2136,
+      "submittedTime": 1796043628,
+      "stateRoot": "0xcd566931166d004bd73efee7839c0c548cb674978a3041138654810249fd9fa0",
+      "withdrawalsRoot": "0x305a044f2773bce55cd68935e60edc6e1014ccc9d0b7c3b552d83e5d26e8d013",
+      "verdict": "match",
+      "exitRoot": "0x80274f3f8caa8d946486bb2eab9e2564f0120765c3428aa5dd95418ef4baa7b3",
+      "withdrawals": [
+        {
+          "index": "77",
+          "recipient": "qor1tesrcgtpmf88qdc0eyexy7h8lagy37hgpxv079",
+          "recipientEvm": "0x5e603c2161Da4E70370Fc932627ae7ff5048fAE8",
+          "amountUqor": "1500000",
+          "exitProof": [
+            "0xb5c17461ebbf936f7d490bf4294a9c1f533f9b88ce47b5b12f101d6b4b720096"
+          ],
+          "chainProof": [
+            "0x721229f6fa823b0132d1393562b29a43baffb73727dd3daf8ccc3a2ce790553a"
+          ]
+        },
+        {
+          "index": "78",
+          "recipient": "qor18zaxtyvrhctm5w5u806hgwsfxjzwrq3m2zhwj7",
+          "recipientEvm": "0x38ba659183BE17bA3A9C3Bf5743A093484E1823b",
+          "amountUqor": "2500000",
+          "exitProof": [
+            "0xd182175430bcc5c364b2eddf3d2b5e1b22f07a2bab5fc48d74756a5e33d35fc2"
+          ],
+          "chainProof": [
+            "0x2ea1ed21807655468262809ba6af603dd963242c3cf67a37950c37ab8badb40e"
           ]
         }
       ],
