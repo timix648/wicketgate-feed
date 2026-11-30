@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T09:15:05.516Z",
+  "updatedAt": "2026-11-30T09:27:28.056Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 1878,
-    "consumed": 1819,
-    "oldestPendingHeight": 11019024
+    "head": 1899,
+    "consumed": 1882,
+    "oldestPendingHeight": 11020668
   },
   "accounts": [
     {
@@ -27,13 +27,13 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "69",
+      "balance": "71",
       "nonce": 0
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "76450000",
-      "nonce": 7
+      "balance": "81150000",
+      "nonce": 8
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
@@ -42,28 +42,28 @@
     },
     {
       "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
-      "balance": "52360000",
+      "balance": "59610000",
       "nonce": 7
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "24670000",
-      "nonce": 27
+      "balance": "25970000",
+      "nonce": 29
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "43050000",
-      "nonce": 10
+      "balance": "41700000",
+      "nonce": 12
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
-      "balance": "18930000",
-      "nonce": 10
+      "balance": "27200000",
+      "nonce": 11
     },
     {
       "id": "0xee5d1ef46a88ff861dcf1509bfac03aefd26185287d07fcc8a7467603c42619a",
-      "balance": "33940000",
-      "nonce": 9
+      "balance": "28270000",
+      "nonce": 10
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
@@ -2941,6 +2941,59 @@
           ],
           "chainProof": [
             "0x5d32546b05fb8eb62cab1c30ba8d1dce288ae11afec76c06d6ea426dff7340d7"
+          ]
+        }
+      ],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 100,
+      "status": "submitted",
+      "inboxStart": 1819,
+      "inboxEnd": 1880,
+      "submittedTime": 1796030175,
+      "stateRoot": "0x58df3f3788b031e40ea065b8612c55523fb43a783a7dbffcc0e311a784a70c8d",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 101,
+      "status": "submitted",
+      "inboxStart": 1880,
+      "inboxEnd": 1882,
+      "submittedTime": 1796030248,
+      "stateRoot": "0x60723c810cd691a187d37d424952931edb072a93375517414bee6adc20f2c483",
+      "withdrawalsRoot": "0xc38c110f5ba40b95327d47d16884548184f6d1b4c2beca3c1635907333811d3e",
+      "verdict": "match",
+      "exitRoot": "0x3fbd1743fb6c016a4017a96a05499fdc14f7e20d7cc687872ef0cc5b2d77ed2e",
+      "withdrawals": [
+        {
+          "index": "69",
+          "recipient": "qor18j8j0hwj7sa60uultl2w0nyvp8caqx3hujpcwq",
+          "recipientEvm": "0x3c8f27DDd2f43Ba7F39f5FD4E7Cc8C09f1d01A37",
+          "amountUqor": "1250000",
+          "exitProof": [
+            "0xb3bc1f8b8a1974d50d9a3d53f974af2c3fac1cd490bbc1ef05ede8aa57530cfc"
+          ],
+          "chainProof": [
+            "0x9006539b649c1635f7b7140f30fc67672f0c8425331c23f38ace703735227065"
+          ]
+        },
+        {
+          "index": "70",
+          "recipient": "qor1dwu72h9ufkaeukr3y7qlmxlsqfmuryz0lk8jl6",
+          "recipientEvm": "0x6BB9E55cbC4DbB9e58712781fd9BF00277C1904f",
+          "amountUqor": "2250000",
+          "exitProof": [
+            "0x47d447254d0e635337fb49c61da8c2a5fb57df9302808db7e67197fdc4e6c741"
+          ],
+          "chainProof": [
+            "0x64882d3bdcb7902df3e0d4fba7bf54dc8650f3e5530e0c8ce2e6b26d88f76ba5"
           ]
         }
       ],
