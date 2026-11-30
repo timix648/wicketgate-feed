@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-11-30T15:05:22.712Z",
+  "updatedAt": "2026-11-30T15:06:47.215Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 159,
-    "consumed": 159,
+    "head": 160,
+    "consumed": 160,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -47,13 +47,13 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "103",
+      "balance": "104",
       "nonce": 0
     },
     {
       "id": "0x6bb3a7bbfff5261cd5c3bff397c8ac219d6ec80667adc6ec9a126d867819c0cb",
-      "balance": "165090000",
-      "nonce": 12
+      "balance": "164590000",
+      "nonce": 13
     },
     {
       "id": "0x9554c942c01410544f113297d9f0ec6ce18fa426d925a89c71e77021e7792bbd",
@@ -3871,6 +3871,49 @@
         "coverQor": 0,
         "advancedQor": 0,
         "watchers": []
+      }
+    },
+    {
+      "index": 72,
+      "status": "submitted",
+      "inboxStart": 159,
+      "inboxEnd": 160,
+      "submittedTime": 1796051125,
+      "stateRoot": "0xe70d5583a72f10eaec0707eb4a5813a45bd41af6d4797afb30cd64de018bcc57",
+      "withdrawalsRoot": "0x8eeabdceefc715724d9e6edea6efd6c6ecdf96745bcd45b3ab6a024fbcc610d4",
+      "verdict": "match",
+      "exitRoot": "0x93424fc79684aaa50cfe78f46d191d5a7c78516927533e3cb0b43386d47e741b",
+      "withdrawals": [
+        {
+          "index": "103",
+          "recipient": "qor1punqj62282n3l228ylx68aycnrq20ymq67qdt7",
+          "recipientEvm": "0x0f2609694A3aa71fA94727CDa3f49898C0a79360",
+          "amountUqor": "500000",
+          "exitProof": [],
+          "chainProof": []
+        }
+      ],
+      "attestationTx": "0x15d88c13a2f288472f19d9920f8736177e42bbef7c82c55a1a773308222ea3fa",
+      "submission": {
+        "tx": "ADC398FA824C6EA9381769D10C96C48E5371E870BC49650F65303BAA1BE944B9",
+        "height": 11034621,
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0x97cca2ad24dfb2f270842b8a17374780cadd36550102bee8c9932a6ba7da0c08",
+        "confirmed": true,
+        "confirmedAt": "2026-11-30T15:06:33.000Z",
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": [
+          "0x1F564CA25a41b8c6F41215Fc9f195c4c289a0d1B",
+          "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8"
+        ]
       }
     }
   ]
