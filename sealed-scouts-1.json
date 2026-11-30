@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T01:56:55.377Z",
+  "updatedAt": "2026-11-30T02:01:18.140Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 28402,
-    "consumed": 28396,
-    "oldestPendingHeight": 11002183
+    "head": 28416,
+    "consumed": 28410,
+    "oldestPendingHeight": 11002363
   },
   "accounts": [
     {
@@ -37552,7 +37552,7 @@
     },
     {
       "index": 2634,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 28200,
       "inboxEnd": 28207,
       "submittedTime": 1796000204,
@@ -37566,7 +37566,7 @@
     },
     {
       "index": 2635,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 28207,
       "inboxEnd": 28214,
       "submittedTime": 1796000337,
@@ -37934,6 +37934,34 @@
       "inboxStart": 28389,
       "inboxEnd": 28396,
       "submittedTime": 1796003749,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 2662,
+      "status": "submitted",
+      "inboxStart": 28396,
+      "inboxEnd": 28403,
+      "submittedTime": 1796003881,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 2663,
+      "status": "submitted",
+      "inboxStart": 28403,
+      "inboxEnd": 28410,
+      "submittedTime": 1796004014,
       "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
       "withdrawalsRoot": "0x",
       "verdict": "match",
