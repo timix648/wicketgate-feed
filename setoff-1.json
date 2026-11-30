@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T19:55:34.325Z",
+  "updatedAt": "2026-11-30T20:27:39.917Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 2472,
-    "consumed": 2397,
-    "oldestPendingHeight": 11044346
+    "head": 2499,
+    "consumed": 2479,
+    "oldestPendingHeight": 11046885
   },
   "accounts": [
     {
@@ -32,12 +32,12 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "87",
+      "balance": "89",
       "nonce": 0
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "119800000",
+      "balance": "127500000",
       "nonce": 13
     },
     {
@@ -47,28 +47,28 @@
     },
     {
       "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
-      "balance": "75200000",
+      "balance": "83280000",
       "nonce": 16
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "43180000",
-      "nonce": 39
+      "balance": "29720000",
+      "nonce": 42
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "36160000",
+      "balance": "41480000",
       "nonce": 21
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
-      "balance": "28110000",
-      "nonce": 22
+      "balance": "25290000",
+      "nonce": 24
     },
     {
       "id": "0xee5d1ef46a88ff861dcf1509bfac03aefd26185287d07fcc8a7467603c42619a",
-      "balance": "24450000",
-      "nonce": 22
+      "balance": "22130000",
+      "nonce": 24
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
@@ -3378,7 +3378,7 @@
     },
     {
       "index": 116,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 2329,
       "inboxEnd": 2393,
       "submittedTime": 1796065086,
@@ -3392,7 +3392,7 @@
     },
     {
       "index": 117,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 2393,
       "inboxEnd": 2397,
       "submittedTime": 1796065200,
@@ -3423,6 +3423,59 @@
           ],
           "chainProof": [
             "0x8a09e1b827160c9d0f59f99315dc1ea2e1362f65cedcd935f6029d1f3d18edb2"
+          ]
+        }
+      ],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 118,
+      "status": "submitted",
+      "inboxStart": 2397,
+      "inboxEnd": 2461,
+      "submittedTime": 1796068867,
+      "stateRoot": "0x9d906c2797490670998be04e613bab50299e3f522517c03caf1f90da2f9ae764",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 119,
+      "status": "submitted",
+      "inboxStart": 2461,
+      "inboxEnd": 2479,
+      "submittedTime": 1796068953,
+      "stateRoot": "0x6a5811d56978fa9fc812836bc445e4b215b107c48c06741dac1ce4a670e60387",
+      "withdrawalsRoot": "0xb0ea330efd9225a8840ab74d26b14b67e02726e96b753d59ccf8a8686b6b8d6b",
+      "verdict": "match",
+      "exitRoot": "0xfd647ace5db8be7f4a3d2278cc82c07316f69d609c36c251c37f0f87ed15be2b",
+      "withdrawals": [
+        {
+          "index": "87",
+          "recipient": "qor1yxt6drp8w8g92rgf4ejkuhwasxe2l0g5f2yjzm",
+          "recipientEvm": "0x2197a68c2771D0550D09Ae656E5DDd81B2AfBD14",
+          "amountUqor": "1250000",
+          "exitProof": [
+            "0x3074dd8504ac7f47e4f3c423bed38c2370ad3c462454b7b6c2425c6e99856538"
+          ],
+          "chainProof": [
+            "0xd36830e407ed6f5fa62e8d56954803097d800123f321953e40e1b49d408421db"
+          ]
+        },
+        {
+          "index": "88",
+          "recipient": "qor1tesrcgtpmf88qdc0eyexy7h8lagy37hgpxv079",
+          "recipientEvm": "0x5e603c2161Da4E70370Fc932627ae7ff5048fAE8",
+          "amountUqor": "2250000",
+          "exitProof": [
+            "0xa93a7b16846485a0e9ba4f405777898122d10b6996d48b76e1b0aaceace40f08"
+          ],
+          "chainProof": [
+            "0x9d620bfc0313840b5a4211c97dc4858baa20086df8e4f88356814ac965210318"
           ]
         }
       ],
