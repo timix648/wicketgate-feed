@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-11-30T16:12:57.366Z",
+  "updatedAt": "2026-11-30T16:19:52.998Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 2322,
-    "consumed": 2262,
-    "oldestPendingHeight": 11034973
+    "head": 2334,
+    "consumed": 2329,
+    "oldestPendingHeight": 11037630
   },
   "accounts": [
     {
@@ -27,13 +27,13 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "83",
+      "balance": "85",
       "nonce": 0
     },
     {
       "id": "0x58d654b74579e388556a94e9ac1ca5e553465b794bdc45c4cea2181b56b95f5d",
-      "balance": "112200000",
-      "nonce": 12
+      "balance": "111790000",
+      "nonce": 13
     },
     {
       "id": "0x81351faebb23160e111140000b98547c22fedc89fd4d6e2c1f9b01c9d5940a4d",
@@ -42,28 +42,28 @@
     },
     {
       "id": "0x9db2dc35c2e2497444ac65f54cda9e4a583a7d7dbdbd734cd2dd1f22a0cea7df",
-      "balance": "73030000",
-      "nonce": 13
+      "balance": "76250000",
+      "nonce": 14
     },
     {
       "id": "0xb4a02e908405b28fc432c17f1868e7746edad98d02d309fd5d62a47e33b57035",
-      "balance": "19550000",
+      "balance": "36520000",
       "nonce": 39
     },
     {
       "id": "0xcb5b6a70a8987f1f6b08f99c5c91b916dca72f7fc3afb48c5552a73c25e5f58e",
-      "balance": "35630000",
+      "balance": "43620000",
       "nonce": 19
     },
     {
       "id": "0xd2f192cbbabbe56501ebfb1fa501d9ee68ce6e89215dec5f9053e62aa598eb26",
-      "balance": "35960000",
-      "nonce": 18
+      "balance": "23810000",
+      "nonce": 20
     },
     {
       "id": "0xee5d1ef46a88ff861dcf1509bfac03aefd26185287d07fcc8a7467603c42619a",
-      "balance": "33530000",
-      "nonce": 18
+      "balance": "24910000",
+      "nonce": 21
     },
     {
       "id": "0xf88e90c66574215c5910a682527d8ec2627116309ec0290c4b1cf1c240f3c35e",
@@ -3312,6 +3312,59 @@
           ],
           "chainProof": [
             "0x8d443393600773b6fb77a00c34e514ab75d5f4f07931c227ed70649afd92adaf"
+          ]
+        }
+      ],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 114,
+      "status": "submitted",
+      "inboxStart": 2262,
+      "inboxEnd": 2326,
+      "submittedTime": 1796055299,
+      "stateRoot": "0x7412fbcca7f5a00522ff020262f2543bbbd5d8a712a132fee7f4e6c145ade328",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 115,
+      "status": "submitted",
+      "inboxStart": 2326,
+      "inboxEnd": 2329,
+      "submittedTime": 1796055399,
+      "stateRoot": "0x3464a387fc07cd89e643e9b006f54b93cd64bca1e2f9167ae6c73698a8f3cfc7",
+      "withdrawalsRoot": "0x169b82d16935531669b4a0a5d5099a5efa1dbf148bd78906dbc4a8378758e05a",
+      "verdict": "match",
+      "exitRoot": "0xb0c6d91a75a317d7994de542f82180c40dd084b4f5a7056d81d62bc5e998809e",
+      "withdrawals": [
+        {
+          "index": "83",
+          "recipient": "qor1dwu72h9ufkaeukr3y7qlmxlsqfmuryz0lk8jl6",
+          "recipientEvm": "0x6BB9E55cbC4DbB9e58712781fd9BF00277C1904f",
+          "amountUqor": "1500000",
+          "exitProof": [
+            "0x9a2ce44214d1aa44750df7267f799a8916af7a8173e99bc9d6cbc65003eb2043"
+          ],
+          "chainProof": [
+            "0xaea099d38431a7c0038d8567fe4793ade0450deef8afdf1773d33ffd98e3e34b"
+          ]
+        },
+        {
+          "index": "84",
+          "recipient": "qor13w7z56ch37yple7qjmvxvcllapeu9xz5xhxj3p",
+          "recipientEvm": "0x8Bbc2a6b178F881FE7c096D86663FFe873C29854",
+          "amountUqor": "2500000",
+          "exitProof": [
+            "0x88f6f0b2d7f49a854074d0cbf2f4b249c7633319ea26e2b2ee01e32eb1b8dc09"
+          ],
+          "chainProof": [
+            "0x6fa9525e3aa73815f57924d703783d132165f5bb7d4d4343951bf644a36e29b1"
           ]
         }
       ],
