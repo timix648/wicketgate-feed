@@ -1,25 +1,25 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-11-30T11:44:18.172Z",
+  "generatedAt": "2026-11-30T12:21:53.364Z",
   "batches": 68,
   "receipts": 68,
-  "valid": 64,
+  "valid": 67,
   "rows": [
     {
       "batch": 0,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "07f5775eeac55a01b3c0cd01887c9faccce37af2c0607d2aad0af1557bb390ad",
-      "anchorHeight": 10195387,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-0.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 1,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "ead59be450d7f0bced9eaf5df81fb0b0372b0e6ce02e145794eee226748fc850",
+      "anchorHeight": 10195500,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-1.json"
     },
     {
       "batch": 2,
@@ -84,8 +84,12 @@
     {
       "batch": 8,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "711c086ea02e0a336d75c74ab40f48d295eb5a58f14e2fd367900839ed40134a",
+      "anchorHeight": 10207600,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-8.json"
     },
     {
       "batch": 9,
@@ -130,8 +134,8 @@
     {
       "batch": 13,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "e20d72aa7bb40b351340e53918ad4225460fb5a2610a8aa14cfc6e910b3e9834",
       "anchorHeight": 10363158,
       "algorithm": "ML-DSA-87",
@@ -659,9 +663,13 @@
     },
     {
       "batch": 66,
-      "status": "submitted",
-      "valid": false,
-      "error": "terminated"
+      "status": "finalized",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "9b12ff544c0f9a17c727ee03afc7726634b4f2803bfc68b31d8fb5e73656d025",
+      "anchorHeight": 11025232,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-66.json"
     },
     {
       "batch": 67,
