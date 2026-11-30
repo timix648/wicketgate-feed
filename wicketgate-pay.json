@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-11-30T20:54:39.157Z",
+  "updatedAt": "2026-11-30T21:24:15.219Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 680,
-    "consumed": 680,
-    "oldestPendingHeight": null
+    "head": 684,
+    "consumed": 683,
+    "oldestPendingHeight": 11050024
   },
   "accounts": [
     {
@@ -114,6 +114,11 @@
       "id": "0x0d95ae801b79f5ef07130a90e4b27b0bd9f6a4d25a0097dafed73d840e47efd0",
       "balance": "500000",
       "nonce": 1
+    },
+    {
+      "id": "0x0db3d332bd98e402b47a4d952841af69a050c2c23be84421b7ab2369a454dacf",
+      "balance": "1800000",
+      "nonce": 2
     },
     {
       "id": "0x0ea3995d8356661023723e76fdd757ea5a9a38212b9fecdd1448e796deb59eff",
@@ -552,7 +557,7 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "319",
+      "balance": "320",
       "nonce": 0
     },
     {
@@ -652,7 +657,7 @@
     },
     {
       "id": "0x6bb3a7bbfff5261cd5c3bff397c8ac219d6ec80667adc6ec9a126d867819c0cb",
-      "balance": "158490000",
+      "balance": "158690000",
       "nonce": 26
     },
     {
@@ -8672,7 +8677,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:35:52.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -9233,7 +9238,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:36:00.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -9739,7 +9744,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:36:10.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -10061,7 +10066,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:36:16.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -10097,7 +10102,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:43:27.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -10133,7 +10138,7 @@
         "confirmed": true,
         "confirmedAt": "2026-11-30T19:49:57.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -10181,7 +10186,7 @@
     },
     {
       "index": 100,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 671,
       "inboxEnd": 672,
       "submittedTime": 1796068604,
@@ -10199,7 +10204,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": null,
       "pool": {
         "batchKey": "0x7fa1050c6f9409dd123aba0f8bf983063c49fb799a71392823212a75c847679a",
@@ -10218,7 +10222,7 @@
     },
     {
       "index": 101,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 672,
       "inboxEnd": 673,
       "submittedTime": 1796068702,
@@ -10236,7 +10240,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": null,
       "pool": {
         "batchKey": "0xed7be5908cd1333de44edb5015f8bcc5b57c9f81192ab43067d51242cd97e667",
@@ -10255,7 +10258,7 @@
     },
     {
       "index": 102,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 673,
       "inboxEnd": 677,
       "submittedTime": 1796068823,
@@ -10321,7 +10324,6 @@
           ]
         }
       ],
-      "attestationTx": "already-attested",
       "submission": null,
       "pool": {
         "batchKey": "0x8e7ffc5c4064263be75b0d806cea263a267200c0b2a2e57f607d94a3cce4d044",
@@ -10340,7 +10342,7 @@
     },
     {
       "index": 103,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 677,
       "inboxEnd": 680,
       "submittedTime": 1796068956,
@@ -10391,7 +10393,6 @@
           ]
         }
       ],
-      "attestationTx": "already-attested",
       "submission": null,
       "pool": {
         "batchKey": "0x0b201f7533dc55aa7324764d606b85f8352d937ef5b65a128d43fbb2f8c69039",
@@ -10405,6 +10406,68 @@
         "watchers": [
           "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
           "0x1F564CA25a41b8c6F41215Fc9f195c4c289a0d1B"
+        ]
+      }
+    },
+    {
+      "index": 104,
+      "status": "submitted",
+      "inboxStart": 680,
+      "inboxEnd": 681,
+      "submittedTime": 1796073407,
+      "stateRoot": "0x4be2f4d06b5c41acfa773f1b0ce3dc92aa21546136d199c3b724ddba3356ad89",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "attestationTx": "not-needed: no withdrawals to exit",
+      "submission": null,
+      "pool": {
+        "batchKey": "0xda65a997467cc9c722fc2fd00850becb5b8c748f7f63c2f526f9174e6bf91a8c",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
+      }
+    },
+    {
+      "index": 105,
+      "status": "submitted",
+      "inboxStart": 681,
+      "inboxEnd": 683,
+      "submittedTime": 1796073542,
+      "stateRoot": "0x53f4cdb9f7058c2018b9f1491ba58b9d169095d23fce9d134234a31d9ac34c43",
+      "withdrawalsRoot": "0x9d571eaaa37aa4719b0d283018805c2c80eb925e21acbc25d4f3ac449179d305",
+      "verdict": "match",
+      "exitRoot": "0xd827a7df7452764f3583422de13a6251a15e7cd61542e72a10deabfaaf4764b7",
+      "withdrawals": [
+        {
+          "index": "319",
+          "recipient": "qor1pjc5ze76sh35sej73zwk0hua0nlrkwyuefdm84",
+          "recipientEvm": "0x0Cb14167DA85e348665e889d67df9D7cFe3b389c",
+          "amountUqor": "1000000",
+          "exitProof": [],
+          "chainProof": []
+        }
+      ],
+      "attestationTx": "0x94bc5453047309b2ef40894ed0045695de5d1b63de60677290534bbf76b0f97e",
+      "submission": null,
+      "pool": {
+        "batchKey": "0xeed77e7cc5f8f0c6788fd7703fece12803dbf179c3d85015be5e616503854cc4",
+        "confirmed": true,
+        "confirmedAt": "2026-11-30T21:21:12.000Z",
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": [
+          "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
+          "0x65261E42C226E4A34256F5f144aE2Ea63Db5BaE4"
         ]
       }
     }
