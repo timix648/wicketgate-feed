@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-11-30T18:44:29.142Z",
+  "updatedAt": "2026-11-30T18:54:09.525Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
@@ -3562,9 +3562,9 @@
       "submission": {
         "tx": "D87440E4650E89EB99FDE44DF333F4C4D272426744385268DDA23BECBB42ED1A",
         "height": 10798528,
-        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
-        "pqVerified": true,
-        "tier": "pqc"
+        "signer": null,
+        "pqVerified": null,
+        "tier": null
       },
       "pool": {
         "batchKey": "0x9c83ea5059cac54641789182443bb8eb0a351eca041f32af074ef87a70a7fee9",
@@ -5301,7 +5301,7 @@
     },
     {
       "index": 81,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 189,
       "inboxEnd": 217,
       "submittedTime": 1796060613,
@@ -5352,7 +5352,6 @@
           ]
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "E54FF5B8271F0E0A59FDE449EC19413022BF3772CDD726083BA0784615BBDD0D",
         "height": 11041124,
@@ -5377,7 +5376,7 @@
     },
     {
       "index": 82,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 217,
       "inboxEnd": 223,
       "submittedTime": 1796060756,
@@ -5481,7 +5480,6 @@
           ]
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "D01B958E595DE77471B594ED7E16CB051E7C2ED6D75AAF88C8B00A02E8151BE6",
         "height": 11041222,
@@ -5506,7 +5504,7 @@
     },
     {
       "index": 83,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 223,
       "inboxEnd": 263,
       "submittedTime": 1796060831,
@@ -5515,7 +5513,6 @@
       "verdict": "match",
       "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "withdrawals": [],
-      "attestationTx": "not-needed: no withdrawals to exit",
       "submission": {
         "tx": "C325A46F20B5DFECC187DD41CE65F2142586F2E5F93E01FD12216ABD44B0D700",
         "height": 11041273,
@@ -7864,14 +7861,17 @@
       },
       "pool": {
         "batchKey": "0x6d74db54a6e60d22a5bf724c9396604832f378fa437933ce04b6edc6737ff6e2",
-        "confirmed": false,
-        "confirmedAt": null,
+        "confirmed": true,
+        "confirmedAt": "2026-11-30T18:45:40.000Z",
         "contested": false,
         "released": false,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
-        "watchers": []
+        "watchers": [
+          "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
+          "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0"
+        ]
       }
     }
   ]
