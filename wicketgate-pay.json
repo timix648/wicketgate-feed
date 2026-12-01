@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-01T16:43:21.335Z",
+  "updatedAt": "2026-12-01T16:49:31.844Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -1665,9 +1665,9 @@
       "submission": {
         "tx": "27C6A35490A85BED5BD91FA86824F67497DF0B1CF12B2F6B077B913791FC4B5C",
         "height": 10195387,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0x3a5f4b97822dc2b0bfb4c220946eef29fc7bb538f043c8ba1beab3a0bdd21e52",
@@ -1704,9 +1704,9 @@
       "submission": {
         "tx": "A96CB4413999E67EA4F3FA11B69AA34F7FC3FAFEFC60F79BB8F06787F75CC1C5",
         "height": 10195500,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0xee3b90dbe2ab70d2da74a181070fcae6630339b7f7e3a610962bc52f0c3c60d7",
@@ -10937,7 +10937,7 @@
     },
     {
       "index": 117,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 699,
       "inboxEnd": 700,
       "submittedTime": 1796139975,
@@ -10955,7 +10955,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "CE91DE1F50A8EC9884ECA94AAE40FB68236EB349F9EAE62D521F003174534464",
         "height": 11095447,
@@ -10980,7 +10979,7 @@
     },
     {
       "index": 118,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 700,
       "inboxEnd": 701,
       "submittedTime": 1796140098,
@@ -10989,7 +10988,6 @@
       "verdict": "match",
       "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "withdrawals": [],
-      "attestationTx": "not-needed: no withdrawals to exit",
       "submission": {
         "tx": "C21C8BED26C425B667BC8ED4403B03B0E1FA6363263FACD3D291E7104FD3A47E",
         "height": 11095530,
