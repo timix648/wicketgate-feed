@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-01T23:46:55.381Z",
+  "updatedAt": "2026-12-01T23:52:36.792Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -11143,7 +11143,7 @@
         "confirmed": true,
         "confirmedAt": "2026-12-01T22:17:13.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
@@ -11269,7 +11269,7 @@
     },
     {
       "index": 125,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 711,
       "inboxEnd": 712,
       "submittedTime": 1796165156,
@@ -11278,7 +11278,6 @@
       "verdict": "match",
       "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "withdrawals": [],
-      "attestationTx": "not-needed: no withdrawals to exit",
       "submission": {
         "tx": "1C67F33EC8E8F7390DEBE2625B6EF03A0D964EA5DC615A3930FACF54CF9BE541",
         "height": 11112676,
@@ -11300,7 +11299,7 @@
     },
     {
       "index": 126,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 712,
       "inboxEnd": 714,
       "submittedTime": 1796165309,
@@ -11318,7 +11317,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "45AF5623FB55FA4DC8F6945184496F0273F677DE4138AA62E0929C6E308BE513",
         "height": 11112781,
