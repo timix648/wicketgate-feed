@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-01T08:20:16.374Z",
+  "updatedAt": "2026-12-01T08:24:31.257Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 33527,
-    "consumed": 33521,
-    "oldestPendingHeight": 11077153
+    "head": 33541,
+    "consumed": 33535,
+    "oldestPendingHeight": 11077332
   },
   "accounts": [
     {
@@ -47730,7 +47730,7 @@
     },
     {
       "index": 3361,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 33325,
       "inboxEnd": 33332,
       "submittedTime": 1796109634,
@@ -47744,7 +47744,7 @@
     },
     {
       "index": 3362,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 33332,
       "inboxEnd": 33339,
       "submittedTime": 1796109762,
@@ -48112,6 +48112,34 @@
       "inboxStart": 33514,
       "inboxEnd": 33521,
       "submittedTime": 1796113167,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 3389,
+      "status": "submitted",
+      "inboxStart": 33521,
+      "inboxEnd": 33528,
+      "submittedTime": 1796113302,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 3390,
+      "status": "submitted",
+      "inboxStart": 33528,
+      "inboxEnd": 33535,
+      "submittedTime": 1796113430,
       "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
       "withdrawalsRoot": "0x",
       "verdict": "match",
