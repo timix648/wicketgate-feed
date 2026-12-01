@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-01T01:54:08.781Z",
+  "updatedAt": "2026-12-01T01:59:35.484Z",
   "watcher": "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8",
   "mode": "challenge",
   "reader": "independent",
   "inbox": {
-    "head": 32288,
-    "consumed": 32282,
-    "oldestPendingHeight": 11061222
+    "head": 32303,
+    "consumed": 32303,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -45266,7 +45266,7 @@
     },
     {
       "index": 3185,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 32093,
       "inboxEnd": 32100,
       "submittedTime": 1796086555,
@@ -45280,7 +45280,7 @@
     },
     {
       "index": 3186,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 32100,
       "inboxEnd": 32107,
       "submittedTime": 1796086689,
@@ -45634,6 +45634,48 @@
       "inboxStart": 32275,
       "inboxEnd": 32282,
       "submittedTime": 1796089962,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 3212,
+      "status": "submitted",
+      "inboxStart": 32282,
+      "inboxEnd": 32289,
+      "submittedTime": 1796090089,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 3213,
+      "status": "submitted",
+      "inboxStart": 32289,
+      "inboxEnd": 32296,
+      "submittedTime": 1796090222,
+      "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": null,
+      "pool": null
+    },
+    {
+      "index": 3214,
+      "status": "submitted",
+      "inboxStart": 32296,
+      "inboxEnd": 32303,
+      "submittedTime": 1796090355,
       "stateRoot": "0x56799b843ba8b4f43698117e0b152993044f9802922087805fb2253092f5d6f4",
       "withdrawalsRoot": "0x",
       "verdict": "match",
