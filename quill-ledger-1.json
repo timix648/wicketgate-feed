@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-01T15:28:18.299Z",
+  "updatedAt": "2026-12-01T15:33:50.974Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 20,
+    "head": 21,
     "consumed": 20,
-    "oldestPendingHeight": null
+    "oldestPendingHeight": 11094817
   },
   "accounts": [
     {
@@ -158,6 +158,25 @@
           "tier": "pqc"
         }
       ],
+      "pool": null
+    },
+    {
+      "index": 4,
+      "status": "rejected",
+      "inboxStart": 20,
+      "inboxEnd": 21,
+      "submittedTime": 1796139072,
+      "stateRoot": "0xc51bae4bb78b10604d57c6390cbec073372416064be20306749e351ae072a399",
+      "withdrawalsRoot": "0x",
+      "verdict": "rejected-on-chain",
+      "reason": "rejected by a fraud proof; its inbox range was rolled back",
+      "submission": {
+        "tx": "769F5529AAA1F8C55C15D30B2744B881A72B98AEA21125A691ED3CC6D17144C0",
+        "height": 11094829,
+        "signer": "qor198ldncc0u6gyz9jfgcuuutz02mvv3ltrgz20as",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
       "pool": null
     }
   ]
