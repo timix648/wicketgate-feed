@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-02T01:27:57.641Z",
+  "generatedAt": "2026-12-02T01:55:50.569Z",
   "batches": 129,
   "receipts": 129,
-  "valid": 124,
+  "valid": 128,
   "rows": [
     {
       "batch": 0,
@@ -48,8 +48,8 @@
     {
       "batch": 4,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "f67766edc1c21970249205fe2800cd558ad7e40f9acfa76bca27aa7e8b4cbb62",
       "anchorHeight": 10206699,
       "algorithm": "ML-DSA-87",
@@ -88,8 +88,12 @@
     {
       "batch": 8,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "711c086ea02e0a336d75c74ab40f48d295eb5a58f14e2fd367900839ed40134a",
+      "anchorHeight": 10207600,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-8.json"
     },
     {
       "batch": 9,
@@ -304,8 +308,12 @@
     {
       "batch": 30,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "931daa1a18f871c53d694ba2518ad97962212a04416b373fa55c45ecf72bb369",
+      "anchorHeight": 10633085,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-30.json"
     },
     {
       "batch": 31,
@@ -340,8 +348,8 @@
     {
       "batch": 34,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "b1c4ae1b80aad2253cf014d4c80d17c4db4cd165ab12f200d75099e643c8bbfb",
       "anchorHeight": 10788896,
       "algorithm": "ML-DSA-87",
@@ -470,8 +478,8 @@
     {
       "batch": 47,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "ef158d0f3ac9e7e3df569447c13a2ac407c5ddcc837a0c24d6e7a51d0f0ca139",
       "anchorHeight": 10961581,
       "algorithm": "ML-DSA-87",
@@ -1000,8 +1008,12 @@
     {
       "batch": 100,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "3d59a412c95144637ff0ea4f091e3fd77d761bf199f0541b74c7d410076dcda1",
+      "anchorHeight": 11046567,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-100.json"
     },
     {
       "batch": 101,
