@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-02T08:09:22.585Z",
+  "generatedAt": "2026-12-02T08:43:01.250Z",
   "batches": 137,
   "receipts": 137,
-  "valid": 126,
+  "valid": 133,
   "rows": [
     {
       "batch": 0,
@@ -38,8 +38,8 @@
     {
       "batch": 3,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "2f80928b3fc4696771724d65c566a8e0eb8115a0e918d2f83100a230dbb785f2",
       "anchorHeight": 10195786,
       "algorithm": "ML-DSA-87",
@@ -88,8 +88,8 @@
     {
       "batch": 8,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "711c086ea02e0a336d75c74ab40f48d295eb5a58f14e2fd367900839ed40134a",
       "anchorHeight": 10207600,
       "algorithm": "ML-DSA-87",
@@ -488,8 +488,12 @@
     {
       "batch": 48,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "27a35654986139d961a13ffeb940793b30b8b2ea790f7a98093dfc0fa3b7a65e",
+      "anchorHeight": 10962898,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-48.json"
     },
     {
       "batch": 49,
@@ -514,8 +518,12 @@
     {
       "batch": 51,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "edf29b7ec90efd42cb07a7509ecd4fa5cea67b43d569ca38ad8afeffa6497f68",
+      "anchorHeight": 10964684,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-51.json"
     },
     {
       "batch": 52,
@@ -640,8 +648,8 @@
     {
       "batch": 64,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "66fede9d6e07d791943687588507e06ec3c137b95d8730ab5bfa7298bba97fdf",
       "anchorHeight": 11013365,
       "algorithm": "ML-DSA-87",
@@ -770,12 +778,8 @@
     {
       "batch": 77,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "24a6e636a76a8958d818e9f46402e2841e53ab29ea7e746d118f7c802f38a685",
-      "anchorHeight": 11036987,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-77.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 78,
@@ -850,8 +854,12 @@
     {
       "batch": 85,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "5c2804de358c79441708b81017881e20e0869a8f82ab4417070237620bef8afe",
+      "anchorHeight": 11041731,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-85.json"
     },
     {
       "batch": 86,
@@ -1006,14 +1014,22 @@
     {
       "batch": 101,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "852f11ba2022ca1aa5f125e2723711c6bc3cdfe4936039e0a56db7a253b817b2",
+      "anchorHeight": 11046634,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-101.json"
     },
     {
       "batch": 102,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "18cab130683518df2b780d0e117181452f5b72e0a05693f23e21ecb1c262804f",
+      "anchorHeight": 11046716,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-102.json"
     },
     {
       "batch": 103,
@@ -1038,8 +1054,8 @@
     {
       "batch": 105,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "53f4cdb9f7058c2018b9f1491ba58b9d169095d23fce9d134234a31d9ac34c43",
       "anchorHeight": 11049951,
       "algorithm": "ML-DSA-87",
@@ -1108,12 +1124,8 @@
     {
       "batch": 112,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "2cb498a06b333dd11817b4d50350ae09aaa2da7837903a32d2522bd78c6650f4",
-      "anchorHeight": 11075676,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-112.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 113,
@@ -1198,12 +1210,8 @@
     {
       "batch": 121,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "31183591534c3984dc4680b0fbc34504ecca661b6bcf0a46cdae254a55c5cd80",
-      "anchorHeight": 11111449,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-121.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 122,
@@ -1228,12 +1236,8 @@
     {
       "batch": 124,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "bba0ebe2e1c20639f1d865dbb2efe418148f4bdd8a4e5456158d2cffabb9c723",
-      "anchorHeight": 11112395,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-124.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 125,
@@ -1328,8 +1332,8 @@
     {
       "batch": 134,
       "status": "submitted",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "488a99081d5c49022e8cbc87c8a84f47cc3c4679d369f8e7628b95890879194d",
       "anchorHeight": 11134830,
       "algorithm": "ML-DSA-87",
@@ -1338,8 +1342,12 @@
     {
       "batch": 135,
       "status": "submitted",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "a9826340cda95ed067fa3e992ce9f7022883ccaa44eb27bc2a9462f4bd96c530",
+      "anchorHeight": 11135601,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-135.json"
     },
     {
       "batch": 136,
