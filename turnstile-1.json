@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-02T23:04:50.648Z",
+  "updatedAt": "2026-12-02T23:06:12.327Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 391,
-    "consumed": 390,
-    "oldestPendingHeight": 11172553
+    "head": 393,
+    "consumed": 391,
+    "oldestPendingHeight": 11172604
   },
   "accounts": [
     {
@@ -116,6 +116,11 @@
       "nonce": 2
     },
     {
+      "id": "0x38323a95286f35bc4e1b084458220f7edb4eec0d8936991eaded56b654a3b84a",
+      "balance": "100000",
+      "nonce": 0
+    },
+    {
       "id": "0x3a1f0ab3fad95173d42cac9b66953ca0f983cf82fd3bb394058d484276ec6001",
       "balance": "0",
       "nonce": 1
@@ -212,8 +217,8 @@
     },
     {
       "id": "0x6e1de0e4ab34a8613f76b3f9ab9c499cbc79b5d1c0950d67a67e9d8480dfb8ed",
-      "balance": "13918000",
-      "nonce": 84
+      "balance": "13818000",
+      "nonce": 85
     },
     {
       "id": "0x6f19acbdff105b7c9ef11441399138fcaa625611f697af57eac63b74d651d532",
@@ -4356,6 +4361,26 @@
       "submission": {
         "tx": "7DF5CEB698D94D9CC670119E29B0CF7379C0DCD003CDD2F3039C8217525F78D2",
         "height": 11172444,
+        "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 149,
+      "status": "submitted",
+      "inboxStart": 390,
+      "inboxEnd": 391,
+      "submittedTime": 1796252701,
+      "stateRoot": "0xf1562da36e9d28d183f3bedecca08e8162600f0329a3de0a6c3942a3e95e6f63",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "A0FAE9C7ED0E1F061E5F6E5B1E36388F45ED80EF677056509A7A592503233ED5",
+        "height": 11172575,
         "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
         "pqVerified": true,
         "tier": "pqc"
