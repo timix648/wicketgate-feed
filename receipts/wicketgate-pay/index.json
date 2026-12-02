@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-02T22:26:21.234Z",
+  "generatedAt": "2026-12-02T23:02:05.705Z",
   "batches": 163,
   "receipts": 163,
-  "valid": 163,
+  "valid": 160,
   "rows": [
     {
       "batch": 0,
@@ -588,8 +588,8 @@
     {
       "batch": 58,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "388156df2bab2dbfd2926ef2c63929069710a61db129abbc21bd54c9a24641f3",
       "anchorHeight": 10991480,
       "algorithm": "ML-DSA-87",
@@ -1228,12 +1228,8 @@
     {
       "batch": 122,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "7eb166184b66ad8f9889325086ba5d99723f5a54ddfe53f97e15537b1bedf7c8",
-      "anchorHeight": 11112087,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-122.json"
+      "valid": false,
+      "error": "REST GET /qorechain/multilayer/v1/anchors/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 123,
@@ -1488,8 +1484,8 @@
     {
       "batch": 148,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "2/6",
       "stateRoot": "2c9c6000138c5d5a5dc291ffdca1f0abf11001ba9e5ce33c7605d3901d30422d",
       "anchorHeight": 11142551,
       "algorithm": "ML-DSA-87",
@@ -1607,7 +1603,7 @@
     },
     {
       "batch": 160,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "90d330d3931eadc4f02aeb3cd4020144c3ac8cd17a92f547117f8df215e84a42",
@@ -1617,7 +1613,7 @@
     },
     {
       "batch": 161,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "a7be3ab615cba058319a4c7d5a264f75255f2fe25b0237d428b3d091153f4747",
@@ -1627,7 +1623,7 @@
     },
     {
       "batch": 162,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "ab508f0a6d81b6c675682a782e749757c1fe3b62680a40784c6751f738408443",
