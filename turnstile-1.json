@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-02T20:04:43.454Z",
+  "updatedAt": "2026-12-02T20:05:21.606Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 273,
-    "consumed": 272,
-    "oldestPendingHeight": 11165138
+    "head": 275,
+    "consumed": 275,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -116,13 +116,18 @@
       "nonce": 1
     },
     {
+      "id": "0x514c9db526b4639ab4b1b518ba371878f52ab611534c14a2906fa9281819198e",
+      "balance": "0",
+      "nonce": 1
+    },
+    {
       "id": "0x5174289d6cbf7630673a421370fd6988687bb1c3c60b9b79ccb05d63d31c72c4",
       "balance": "190000",
       "nonce": 1
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "56",
+      "balance": "57",
       "nonce": 0
     },
     {
@@ -137,8 +142,8 @@
     },
     {
       "id": "0x59e944210d3dcd56d2fa674b7b78db02d85444478e57e15a0d2a873a4f84eaae",
-      "balance": "1833000",
-      "nonce": 23
+      "balance": "1823000",
+      "nonce": 24
     },
     {
       "id": "0x5add7965c181c3ea9dbe8c1c57b6445ec0fafe1650bae0ecf8f2093c8105d193",
@@ -157,8 +162,8 @@
     },
     {
       "id": "0x6e1de0e4ab34a8613f76b3f9ab9c499cbc79b5d1c0950d67a67e9d8480dfb8ed",
-      "balance": "15578000",
-      "nonce": 62
+      "balance": "15478000",
+      "nonce": 63
     },
     {
       "id": "0x730bb96d1cdbe77fb84dc96989a4dd10b4e00cb75d981629d52ccb513b442d69",
@@ -322,7 +327,7 @@
     },
     {
       "id": "0xed9364ec15e9f83b6507ff660fc6e774f9815aec816a1f6984971ae040d87438",
-      "balance": "3683500",
+      "balance": "3783500",
       "nonce": 11
     },
     {
@@ -2925,6 +2930,35 @@
       "submission": {
         "tx": "128F92F38E43045554426E2FFD358D0B421288FA3919E3C7D534CFB2ED8791DC",
         "height": 11165068,
+        "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 102,
+      "status": "submitted",
+      "inboxStart": 272,
+      "inboxEnd": 275,
+      "submittedTime": 1796241909,
+      "stateRoot": "0xb03a8591a5b0a1e507ce143bb0fea49339ba9af406b9d28d095d364e4b24dbd2",
+      "withdrawalsRoot": "0xe7f798e3445a79ea8a968cc15e1f113290103fd6340141aee9f214e153abc0b0",
+      "verdict": "match",
+      "exitRoot": "0x367a686069fcd53a1aa34cc2c485d854ecaccada3441335a39fdb27138502a0c",
+      "withdrawals": [
+        {
+          "index": "56",
+          "recipient": "qor1auezlu066x7eqqa6zdnjhpylfxlsvxlp05yamh",
+          "recipientEvm": "0xef322FF1fAd1Bd9003bA13672b849f49bF061Be1",
+          "amountUqor": "10000",
+          "exitProof": [],
+          "chainProof": []
+        }
+      ],
+      "submission": {
+        "tx": "DDB9AD973E65C20950E614E5177CACEC34C8B8712FEC32C10C90A498DFD675CB",
+        "height": 11165198,
         "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
         "pqVerified": true,
         "tier": "pqc"
