@@ -10,19 +10,19 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-02T12:27:31.657Z",
+  "updatedAt": "2026-12-02T12:30:47.935Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
     "head": 245,
-    "consumed": 241,
-    "oldestPendingHeight": 11146149
+    "consumed": 245,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
       "id": "0x4440e3ad9ecb245fc8d78d1316a12a04b1532b385d9ce789bbe755921b8240a5",
-      "balance": "135000",
+      "balance": "138000",
       "nonce": 1
     },
     {
@@ -32,8 +32,8 @@
     },
     {
       "id": "0x8acbec1eabd655feaf7ba20cd3c4fdc1cfa94dad2201f07cb5960f16780c8867",
-      "balance": "1362000",
-      "nonce": 139
+      "balance": "1359000",
+      "nonce": 142
     },
     {
       "id": "0xc315c86cd505498baed77277d6668a014bd3a92f36c419e3c1d5c1a31ad50336",
@@ -976,7 +976,7 @@
     },
     {
       "index": 45,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 221,
       "inboxEnd": 225,
       "submittedTime": 1796211035,
@@ -1068,6 +1068,26 @@
       "submission": {
         "tx": "E55069CD7253BD41B94FB2CC7F88F2ED2E1D2FE20A2DBC3DC3B90C0E34B05BF2",
         "height": 11146147,
+        "signer": "qor10gtmklrulmm6l06gwt7fq4d4r0pve5a4a7ut0e",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 50,
+      "status": "submitted",
+      "inboxStart": 241,
+      "inboxEnd": 245,
+      "submittedTime": 1796214615,
+      "stateRoot": "0x8c98e009e624449ebc119e92c372d05935ae2cff5a53b555bc2e71cc75a2ec0e",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "5D76C7D3BF061D492A8337FC96383928617FA2B6CAD08119D496ECE567EC8942",
+        "height": 11146558,
         "signer": "qor10gtmklrulmm6l06gwt7fq4d4r0pve5a4a7ut0e",
         "pqVerified": true,
         "tier": "pqc"
