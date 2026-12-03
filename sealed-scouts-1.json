@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-03T06:52:43.238Z",
+  "updatedAt": "2026-12-03T06:53:53.226Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 44316,
-    "consumed": 44298,
-    "oldestPendingHeight": 11191633
+    "head": 44322,
+    "consumed": 44322,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -34736,9 +34736,9 @@
       "submission": {
         "tx": "ACA77B4504AEF655DC6774C6343DD51307BB812CFD24014B4EAE9055374CCBA7",
         "height": 10893090,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -34756,9 +34756,9 @@
       "submission": {
         "tx": "26C23EDD6976D01E96183A257452FB8237785CD7D07F47FC6286B1485D5981A8",
         "height": 10893254,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -81523,6 +81523,26 @@
       "submission": {
         "tx": "169B8F0F0750976719F258A3127578A07E0C0665D8D4B5E43A9C224A20EE4E6A",
         "height": 11191621,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4071,
+      "status": "submitted",
+      "inboxStart": 44298,
+      "inboxEnd": 44322,
+      "submittedTime": 1796280820,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "2806624E07FEFBFFC6618DF3F26C39331F5F71D896F39626DEACB33C2AD185A2",
+        "height": 11191860,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
