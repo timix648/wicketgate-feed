@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-03T11:05:14.211Z",
+  "updatedAt": "2026-12-03T11:08:50.835Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 45305,
-    "consumed": 45290,
-    "oldestPendingHeight": 11202073
+    "head": 45324,
+    "consumed": 45324,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -27916,9 +27916,9 @@
       "submission": {
         "tx": "484725FF5AFB582773634994964E38D97E422AE7B7685B78EA51E3D1DE6BF4B7",
         "height": 10653442,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -27936,9 +27936,9 @@
       "submission": {
         "tx": "DAB244B4C4538364453832DDE362AEA19BD2998D085EDC9D1C384461D0451159",
         "height": 10653535,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -82685,6 +82685,26 @@
         "height": 11202049,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4129,
+      "status": "submitted",
+      "inboxStart": 45290,
+      "inboxEnd": 45324,
+      "submittedTime": 1796296111,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "3486B2F4D6CFE9798311A518430AC44702AE7806A3C2E5E8386FDA44CA1CBEFE",
+        "height": 11202354,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": null,
         "tier": "pqc"
       },
       "pool": null
