@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-03T07:20:04.706Z",
+  "updatedAt": "2026-12-03T07:20:50.194Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
     "head": 44425,
-    "consumed": 44424,
-    "oldestPendingHeight": 11192939
+    "consumed": 44425,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -34016,9 +34016,9 @@
       "submission": {
         "tx": "7FF2DCCF6E9A2BFE0D637BADCBC46E239F4D1709D4E48DFE73588CB020E74754",
         "height": 10887672,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -34036,9 +34036,9 @@
       "submission": {
         "tx": "E3945D18F787761F97A444F6935A1121667FDDB7CEC3A6D3866F77AA844151D6",
         "height": 10887849,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -81351,7 +81351,7 @@
     },
     {
       "index": 4062,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 44173,
       "inboxEnd": 44197,
       "submittedTime": 1796278831,
@@ -81703,6 +81703,26 @@
       "submission": {
         "tx": "FAEA989587C0606CF1E96812FAFA3AB0F4140BB90D447AE70CBE15CDB013D60F",
         "height": 11192933,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4080,
+      "status": "submitted",
+      "inboxStart": 44424,
+      "inboxEnd": 44425,
+      "submittedTime": 1796282436,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "1A218697046AC0F509E7513DBBB5DFE4B712AE8C39AE11F470CDC03661E5E577",
+        "height": 11192971,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
