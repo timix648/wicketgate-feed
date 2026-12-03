@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-03T01:18:26.281Z",
+  "updatedAt": "2026-12-03T01:22:10.571Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 474,
-    "consumed": 474,
+    "head": 475,
+    "consumed": 475,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -256,9 +256,14 @@
       "nonce": 1
     },
     {
+      "id": "0x6cd48cfa7b4c3c7a4d9949410b4cc0217b6a407d20f905852e76708da40c3e8f",
+      "balance": "100000",
+      "nonce": 0
+    },
+    {
       "id": "0x6e1de0e4ab34a8613f76b3f9ab9c499cbc79b5d1c0950d67a67e9d8480dfb8ed",
-      "balance": "12668000",
-      "nonce": 101
+      "balance": "12568000",
+      "nonce": 102
     },
     {
       "id": "0x6f19acbdff105b7c9ef11441399138fcaa625611f697af57eac63b74d651d532",
@@ -5061,7 +5066,7 @@
     },
     {
       "index": 172,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 434,
       "inboxEnd": 437,
       "submittedTime": 1796257193,
@@ -5532,6 +5537,26 @@
       "submission": {
         "tx": "DAA9CE3B0546A686D102C7D5C5B1AAD133AD775EC059AACB5157349974CC9C75",
         "height": 11178056,
+        "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 191,
+      "status": "submitted",
+      "inboxStart": 474,
+      "inboxEnd": 475,
+      "submittedTime": 1796260885,
+      "stateRoot": "0x66ae5d692350c2f8f624ad316176288b6335e57228cf7ff70134826db410bafa",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "A7A404FCF38F7D95B4CD184EF2F8FEE80A47C9F2A3634E6085A9066546926A0D",
+        "height": 11178188,
         "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
         "pqVerified": true,
         "tier": "pqc"
