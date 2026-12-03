@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-03T00:43:33.123Z",
+  "updatedAt": "2026-12-03T00:47:48.588Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 452,
-    "consumed": 452,
-    "oldestPendingHeight": null
+    "head": 454,
+    "consumed": 453,
+    "oldestPendingHeight": 11176768
   },
   "accounts": [
     {
@@ -212,8 +212,8 @@
     },
     {
       "id": "0x59e944210d3dcd56d2fa674b7b78db02d85444478e57e15a0d2a873a4f84eaae",
-      "balance": "1228000",
-      "nonce": 51
+      "balance": "1028000",
+      "nonce": 52
     },
     {
       "id": "0x5a90dde70e2bce98a2b050c8e30c88566328955025e09f361d0a03c430685b04",
@@ -382,7 +382,7 @@
     },
     {
       "id": "0x9fc938aee911f4b79e8f5ef0ee9307b270e7b6c3732923d939356a1bae69b42d",
-      "balance": "3589500",
+      "balance": "3789500",
       "nonce": 0
     },
     {
@@ -4757,7 +4757,7 @@
     },
     {
       "index": 161,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 414,
       "inboxEnd": 415,
       "submittedTime": 1796255082,
@@ -5228,6 +5228,26 @@
       "submission": {
         "tx": "BF4793E8ED86D8EEC218CD071EE4D71D7BF249471987E14D641CF1DEBB91C5EE",
         "height": 11176606,
+        "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 180,
+      "status": "submitted",
+      "inboxStart": 452,
+      "inboxEnd": 453,
+      "submittedTime": 1796258774,
+      "stateRoot": "0xac80174c982c8f0d941c3468e9c9e9f968575c4b3daf7f1a8559393f8514af44",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "CD1A2E5CCD0FE5414D0A45D7C968EAC0C655538758881C263CC6F052557EEDF6",
+        "height": 11176737,
         "signer": "qor14hk7glhlegyyhl3lszwyp82jyuvl8a7aszy49p",
         "pqVerified": true,
         "tier": "pqc"
