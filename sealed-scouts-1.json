@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-04T11:32:46.396Z",
+  "updatedAt": "2026-12-04T11:35:50.988Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 51206,
-    "consumed": 51119,
-    "oldestPendingHeight": 11261652
+    "head": 51218,
+    "consumed": 51218,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -85691,7 +85691,7 @@
     },
     {
       "index": 4279,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 50896,
       "inboxEnd": 50960,
       "submittedTime": 1796380441,
@@ -85711,7 +85711,7 @@
     },
     {
       "index": 4280,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 50960,
       "inboxEnd": 50968,
       "submittedTime": 1796380454,
@@ -85803,6 +85803,46 @@
       "submission": {
         "tx": "3D0540A9006582AF8C01390866C5D18D0669342D65E631788BB36DB188D2D3A8",
         "height": 11261642,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4285,
+      "status": "submitted",
+      "inboxStart": 51119,
+      "inboxEnd": 51183,
+      "submittedTime": 1796384105,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "6EE1E6B422AF9615E0EDA39F3FDE5256E3D38F336E25129F17802330ABE4FFC0",
+        "height": 11262608,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4286,
+      "status": "submitted",
+      "inboxStart": 51183,
+      "inboxEnd": 51218,
+      "submittedTime": 1796384141,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "54E7C526289B57EC51DFB9FDC4F6CF8CF8F8C571B0F2B3E322E6E11F197E104F",
+        "height": 11262633,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
