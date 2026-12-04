@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-04T19:30:07.789Z",
+  "updatedAt": "2026-12-04T19:31:39.347Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 763,
-    "consumed": 763,
+    "head": 765,
+    "consumed": 765,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -697,7 +697,7 @@
     },
     {
       "id": "0x6bb3a7bbfff5261cd5c3bff397c8ac219d6ec80667adc6ec9a126d867819c0cb",
-      "balance": "149490000",
+      "balance": "149690000",
       "nonce": 48
     },
     {
@@ -1578,6 +1578,11 @@
     {
       "id": "0xed18b94e841072a3cc854a1eddb542d9e25f96c024f4d7b98182180d40094bd1",
       "balance": "500000",
+      "nonce": 1
+    },
+    {
+      "id": "0xee338ef3c8dfb3110a98829b4d0f0bbdb619133cd350e4d757d39c7eb40ee6ab",
+      "balance": "2800000",
       "nonce": 1
     },
     {
@@ -12816,6 +12821,37 @@
           "0x65261E42C226E4A34256F5f144aE2Ea63Db5BaE4",
           "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0"
         ]
+      }
+    },
+    {
+      "index": 163,
+      "status": "submitted",
+      "inboxStart": 763,
+      "inboxEnd": 765,
+      "submittedTime": 1796412644,
+      "stateRoot": "0x4d16349509afac012b5c3f1f8d4e36eba50f9b35529c59b94d0c482550879d37",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "attestationTx": "not-needed: no withdrawals to exit",
+      "submission": {
+        "tx": "F5E92E4921983C59A866EAB5BEB7E9202A8320EA8240E129092B056D59136C41",
+        "height": 11282136,
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0xb3a13e964b9e22a2d0b612aa34ec7f65b114154a0231c57c238f6ed64fddb725",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
       }
     }
   ]
