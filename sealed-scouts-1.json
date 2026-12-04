@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-04T13:24:32.063Z",
+  "updatedAt": "2026-12-04T13:25:29.754Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 51662,
-    "consumed": 51575,
-    "oldestPendingHeight": 11266242
+    "head": 51665,
+    "consumed": 51665,
+    "oldestPendingHeight": null
   },
   "accounts": [
     {
@@ -86063,6 +86063,46 @@
       "submission": {
         "tx": "21EC4946342D96711D9754F23DF0D912661896D0DFE29BD8831D6C8189461463",
         "height": 11266233,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4298,
+      "status": "submitted",
+      "inboxStart": 51575,
+      "inboxEnd": 51639,
+      "submittedTime": 1796390707,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "8765BF86FFE34735E5A4A4A0A3DCDE30F99EB36A08569BCB3C0687A8AB762F20",
+        "height": 11267129,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4299,
+      "status": "submitted",
+      "inboxStart": 51639,
+      "inboxEnd": 51665,
+      "submittedTime": 1796390722,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "DDACBF085645CDC85BEE2C7E37DD204CF065782A4FFEF27473684A9747871154",
+        "height": 11267139,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
