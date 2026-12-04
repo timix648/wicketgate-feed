@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-04T20:12:42.068Z",
+  "generatedAt": "2026-12-04T20:43:13.603Z",
   "batches": 166,
   "receipts": 166,
-  "valid": 164,
+  "valid": 165,
   "rows": [
     {
       "batch": 0,
@@ -28,8 +28,12 @@
     {
       "batch": 2,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/2 failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "fe31b41d7b01c52356bd03c885860311eaa2ee518902f605dbc636573f8b85ab",
+      "anchorHeight": 10195599,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-2.json"
     },
     {
       "batch": 3,
@@ -324,8 +328,8 @@
     {
       "batch": 32,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "2643c2d1436dc4ca1cea1f8ff9c77197ba44e747473d3203766373c675d7f065",
       "anchorHeight": 10785936,
       "algorithm": "ML-DSA-87",
@@ -1414,8 +1418,8 @@
     {
       "batch": 141,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "aa84b9d164fdb85bf586a75dbba851754d4cec88f4edd20af22422f16c362e1b",
       "anchorHeight": 11140688,
       "algorithm": "ML-DSA-87",
@@ -1633,7 +1637,7 @@
     },
     {
       "batch": 163,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "4d16349509afac012b5c3f1f8d4e36eba50f9b35529c59b94d0c482550879d37",
@@ -1643,7 +1647,7 @@
     },
     {
       "batch": 164,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "98cfe769eac3b91555acfdbb3549a0630270211c14c7f18429fdabaec0901e3f",
@@ -1653,7 +1657,7 @@
     },
     {
       "batch": 165,
-      "status": "submitted",
+      "status": "finalized",
       "valid": true,
       "checks": "6/6",
       "stateRoot": "8c82a8146088e948ea5799a8f22851b20ab9ded8e3c8b38e60b5189779e68c25",
