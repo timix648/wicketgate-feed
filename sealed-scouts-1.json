@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-04T03:37:21.995Z",
+  "updatedAt": "2026-12-04T03:37:52.547Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 49275,
-    "consumed": 49275,
+    "head": 49278,
+    "consumed": 49278,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -5136,9 +5136,9 @@
       "submission": {
         "tx": "C872F16C8D3FEE839DCA6211D59EE4367B342C1058D0400E33ABF127DB0BF0A3",
         "height": 10464153,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -5156,9 +5156,9 @@
       "submission": {
         "tx": "DC6C7527A804B31AA54F880D47E2B4F4A1611735B61CDFCCFB06B9F2ADD32B1C",
         "height": 10464243,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -84803,6 +84803,26 @@
       "submission": {
         "tx": "5D85E3CA0E78D8993933284897A0B74691DEF4ED18FFE06CED6D0C4B993B3359",
         "height": 11242983,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4235,
+      "status": "submitted",
+      "inboxStart": 49275,
+      "inboxEnd": 49278,
+      "submittedTime": 1796355463,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "C7F8E1C1511FD0CA5CA142A0EC24710105557396A635EEF443DB9B18ADD327B5",
+        "height": 11243009,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
