@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-04T17:34:29.678Z",
+  "generatedAt": "2026-12-04T18:07:30.378Z",
   "batches": 163,
   "receipts": 163,
-  "valid": 162,
+  "valid": 160,
   "rows": [
     {
       "batch": 0,
@@ -68,8 +68,12 @@
     {
       "batch": 6,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/6 failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "39ce3cce5901bf8b00198e97a9396190e4954a3aaf24027a7c9ca026076a6309",
+      "anchorHeight": 10206794,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-6.json"
     },
     {
       "batch": 7,
@@ -714,22 +718,14 @@
     {
       "batch": 71,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "be004cfb4a80006974980efaf1eeb4f577ab2f388b2a9462ab2db405d06474b3",
-      "anchorHeight": 11034404,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-71.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/71 failed: 429 Too Many Requests"
     },
     {
       "batch": 72,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "e70d5583a72f10eaec0707eb4a5813a45bd41af6d4797afb30cd64de018bcc57",
-      "anchorHeight": 11034621,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-72.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 73,
@@ -1324,12 +1320,8 @@
     {
       "batch": 132,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "100412cf4a8609c73c6b07df27061e582e4c9ffffaf6df4a189249f1f18ecbc2",
-      "anchorHeight": 11129988,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-132.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/132 failed: 429 Too Many Requests"
     },
     {
       "batch": 133,
