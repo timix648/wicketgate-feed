@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-06T07:05:23.311Z",
+  "generatedAt": "2026-12-06T07:32:16.286Z",
   "batches": 166,
   "receipts": 166,
-  "valid": 162,
+  "valid": 165,
   "rows": [
     {
       "batch": 0,
@@ -238,12 +238,8 @@
     {
       "batch": 23,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "6d217801ee79edbabeaf7252c76209ee2bd4dfdd8686ce63453682c0cfd331bc",
-      "anchorHeight": 10630452,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-23.json"
+      "valid": false,
+      "error": "fetch failed"
     },
     {
       "batch": 24,
@@ -828,8 +824,8 @@
     {
       "batch": 82,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "2154b06ae959ddba01d1fb8c136d8dac10dada41bf0421bed1d1acbe2b684cb8",
       "anchorHeight": 11041222,
       "algorithm": "ML-DSA-87",
@@ -1048,8 +1044,8 @@
     {
       "batch": 104,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "4be2f4d06b5c41acfa773f1b0ce3dc92aa21546136d199c3b724ddba3356ad89",
       "anchorHeight": 11049859,
       "algorithm": "ML-DSA-87",
@@ -1218,8 +1214,8 @@
     {
       "batch": 121,
       "status": "finalized",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "31183591534c3984dc4680b0fbc34504ecca661b6bcf0a46cdae254a55c5cd80",
       "anchorHeight": 11111449,
       "algorithm": "ML-DSA-87",
@@ -1268,8 +1264,12 @@
     {
       "batch": 126,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "ec6a5f1e82f02b9358d83e152ea81e173eb0b720b9ff338ca5cb8ca8c175f10d",
+      "anchorHeight": 11112781,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-126.json"
     },
     {
       "batch": 127,
