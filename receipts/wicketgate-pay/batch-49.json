@@ -18,16 +18,16 @@
     "compressedStateProof": ""
   },
   "verification": {
-    "valid": true,
+    "valid": false,
     "mode": "chain",
     "checks": {
-      "rollupLayerBinding": true,
-      "batchStateRoot": true,
-      "anchorOnChain": true,
-      "creatorAuthority": true,
-      "pqcSignature": true,
-      "chainBinding": true
+      "rollupLayerBinding": false,
+      "batchStateRoot": false,
+      "anchorOnChain": false,
+      "creatorAuthority": false,
+      "pqcSignature": false,
+      "chainBinding": false
     },
-    "checkedAt": "2026-12-06T00:04:06.154Z"
+    "checkedAt": "2026-12-06T00:36:34.306Z"
   }
 }
