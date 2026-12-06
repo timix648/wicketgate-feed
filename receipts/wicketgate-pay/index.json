@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-06T07:32:16.286Z",
+  "generatedAt": "2026-12-06T08:03:25.864Z",
   "batches": 166,
   "receipts": 166,
-  "valid": 165,
+  "valid": 166,
   "rows": [
     {
       "batch": 0,
@@ -238,8 +238,12 @@
     {
       "batch": 23,
       "status": "finalized",
-      "valid": false,
-      "error": "fetch failed"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "6d217801ee79edbabeaf7252c76209ee2bd4dfdd8686ce63453682c0cfd331bc",
+      "anchorHeight": 10630452,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-23.json"
     },
     {
       "batch": 24,
