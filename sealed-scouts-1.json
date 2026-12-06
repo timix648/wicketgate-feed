@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-06T21:39:19.590Z",
+  "updatedAt": "2026-12-06T21:42:19.113Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 65632,
-    "consumed": 52960,
-    "oldestPendingHeight": 11280282
+    "head": 65640,
+    "consumed": 53024,
+    "oldestPendingHeight": 11280913
   },
   "accounts": [
     {
@@ -86683,6 +86683,26 @@
       "submission": {
         "tx": "48C2516892BAFEA016BE3A714498271520A3303FBD3ECEF175642A8D1EEA3044",
         "height": 11407353,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4329,
+      "status": "submitted",
+      "inboxStart": 52960,
+      "inboxEnd": 53024,
+      "submittedTime": 1796593251,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "FF6642BFBA12163152CA11178CC1C9A73C964DA22AEE03A68D1E7720691F6763",
+        "height": 11407444,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
         "tier": "pqc"
