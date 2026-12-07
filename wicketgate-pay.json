@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-07T13:02:46.675Z",
+  "updatedAt": "2026-12-07T13:05:29.390Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -10778,9 +10778,9 @@
       "submission": {
         "tx": "4F32D1A0F7DDF025229966E3DE56F55988CF0267DE3110EB4E0EF4B71269CF3C",
         "height": 11074719,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0xc3cbc49b0c966708818644f5d734ab18dcc1de20f16a2cfdc1a31cb5df73da98",
@@ -10808,9 +10808,9 @@
       "submission": {
         "tx": "E65EB676B58015DA873C4756CA71C5EEFD9CF939399F62041A66B90B1A91C167",
         "height": 11075204,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0x187c6c748f61606ebef32950df74f401cdbad38ea456b3e286b30005293ea3ed",
@@ -10838,9 +10838,9 @@
       "submission": {
         "tx": "94009962D19C3F4F3C75788808C819BCC1FB36C18EAFFCD4AE79E3A709CB0798",
         "height": 11075676,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0xac8895dde6601eb9093219e54df91874db9358eee5a36d37dd67450632194f85",
@@ -13137,7 +13137,7 @@
     },
     {
       "index": 171,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 772,
       "inboxEnd": 773,
       "submittedTime": 1796644908,
@@ -13155,7 +13155,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "2476A7A81C669DD76C9D22AFEA7D91EDFEC752713C79F84E3C16D45787A31578",
         "height": 11443665,
