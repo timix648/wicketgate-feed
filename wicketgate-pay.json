@@ -10,13 +10,13 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-07T08:42:51.736Z",
+  "updatedAt": "2026-12-07T08:44:29.460Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 769,
-    "consumed": 769,
+    "head": 770,
+    "consumed": 770,
     "oldestPendingHeight": null
   },
   "accounts": [
@@ -13030,7 +13030,7 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "0x8798c330c4e6a1aa64cd4a0cb50384e23bc7a4eea860ddf53876f39e4bef88db",
+      "attestationTx": "already-attested",
       "submission": {
         "tx": "23F62A2DB56B4541060B05B2928D3C3184D400237FAD1868F5CABBC36074B2D5",
         "height": 11435277,
@@ -13040,14 +13040,17 @@
       },
       "pool": {
         "batchKey": "0x14b6a9b3545881d258f5f6d9115a647bc430828627b28b2e69c69202a8e7d18e",
-        "confirmed": false,
-        "confirmedAt": null,
+        "confirmed": true,
+        "confirmedAt": "2026-12-07T08:42:58.000Z",
         "contested": false,
         "released": false,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
-        "watchers": []
+        "watchers": [
+          "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
+          "0x65261E42C226E4A34256F5f144aE2Ea63Db5BaE4"
+        ]
       }
     }
   ]
