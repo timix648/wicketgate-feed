@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-07T16:29:45.535Z",
+  "generatedAt": "2026-12-07T17:00:41.042Z",
   "batches": 172,
   "receipts": 172,
-  "valid": 168,
+  "valid": 171,
   "rows": [
     {
       "batch": 0,
@@ -378,8 +378,8 @@
     {
       "batch": 37,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "e3865401ca2c158187b5f227d920d303fa4d89cb841fb1c75edd84a8d02163ea",
       "anchorHeight": 10798528,
       "algorithm": "ML-DSA-87",
@@ -388,14 +388,22 @@
     {
       "batch": 38,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "233a285d43c1319e98efe9c115500c5eaff0f177cc731cf027f9582ae70eb701",
+      "anchorHeight": 10805810,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-38.json"
     },
     {
       "batch": 39,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "233a285d43c1319e98efe9c115500c5eaff0f177cc731cf027f9582ae70eb701",
+      "anchorHeight": 10805810,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-39.json"
     },
     {
       "batch": 40,
@@ -1330,8 +1338,8 @@
     {
       "batch": 133,
       "status": "finalized",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "9fa72e15c4f7bb53e4e016c63f907b32ec48edf4eff388dbadf135ac35eeef6f",
       "anchorHeight": 11130633,
       "algorithm": "ML-DSA-87",
@@ -1510,8 +1518,8 @@
     {
       "batch": 151,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "527f3893a0da5db690a181349fb8afff090b9035bf53ac52d50a738187d1858b",
       "anchorHeight": 11145365,
       "algorithm": "ML-DSA-87",
