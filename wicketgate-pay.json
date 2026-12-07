@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-07T10:53:17.236Z",
+  "updatedAt": "2026-12-07T11:33:58.718Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -12918,9 +12918,9 @@
       "submission": {
         "tx": "905AE3A5C60A0444C06B8E3ABD54DCF4F539FEE58822BFE15B2670CF50B00D5C",
         "height": 11282372,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0xa8a64d6bff367219d25dc26fc9c4fd0bb73edb8e711cd720eb65745ed489012e",
@@ -12951,9 +12951,9 @@
       "submission": {
         "tx": "BC39C833856D2B1B55132AA418C8B5C9F2FA6930AE4BFB47DF7BF622EF904CAC",
         "height": 11415955,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0x0a9c2db8eddf2a5fcd89df5f45ce30d1aca5b2010807ba5e7f84d9e1596321f2",
@@ -12990,9 +12990,9 @@
       "submission": {
         "tx": "3D26E3FF6E3EDFE82DD02F91D94487F9A3BAF008BF33C47203EAFAE3F18F668B",
         "height": 11433238,
-        "signer": null,
-        "pqVerified": null,
-        "tier": null
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
       },
       "pool": {
         "batchKey": "0x2b5ae04ec24f5803d2a8f5d535afec6506b38c44a51c2ecfa23bb9867b303498",
@@ -13053,7 +13053,7 @@
     },
     {
       "index": 169,
-      "status": "submitted",
+      "status": "finalized",
       "inboxStart": 770,
       "inboxEnd": 771,
       "submittedTime": 1796637437,
@@ -13071,7 +13071,6 @@
           "chainProof": []
         }
       ],
-      "attestationTx": "already-attested",
       "submission": {
         "tx": "D0E2432ED606B0356654B2FD1A102B1D4B182165397D5CF664A79DC45A8FA5AC",
         "height": 11438428,
@@ -13084,7 +13083,7 @@
         "confirmed": true,
         "confirmedAt": "2026-12-07T09:58:58.000Z",
         "contested": false,
-        "released": false,
+        "released": true,
         "openAdvances": 0,
         "coverQor": 0,
         "advancedQor": 0,
