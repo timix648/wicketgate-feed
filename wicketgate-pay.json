@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-07T08:38:45.500Z",
+  "updatedAt": "2026-12-07T08:42:51.736Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -592,7 +592,7 @@
     },
     {
       "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
-      "balance": "364",
+      "balance": "365",
       "nonce": 0
     },
     {
@@ -697,8 +697,8 @@
     },
     {
       "id": "0x6bb3a7bbfff5261cd5c3bff397c8ac219d6ec80667adc6ec9a126d867819c0cb",
-      "balance": "148690000",
-      "nonce": 50
+      "balance": "148190000",
+      "nonce": 51
     },
     {
       "id": "0x6d190087f5acf9a13f078e17f177ae5b066acc0e246b89ad6560807ad4a6279e",
@@ -13008,6 +13008,46 @@
           "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
           "0xe9916f8cf1D98E47f7FCC518800C2Ef72cb703D8"
         ]
+      }
+    },
+    {
+      "index": 168,
+      "status": "submitted",
+      "inboxStart": 769,
+      "inboxEnd": 770,
+      "submittedTime": 1796632940,
+      "stateRoot": "0x11270d642b52156584edc25c2c200328e85a1905bd8e5469e3a046832ee1109e",
+      "withdrawalsRoot": "0x43daa110cecbcdb5fe1f52f52417a34fe61d17e14fb8495898113618d564d4b3",
+      "verdict": "match",
+      "exitRoot": "0x84bc2f71c9b6cc5f0f9f66bb11dbf0da14e58d73efa28084d0acc03f51cb2e37",
+      "withdrawals": [
+        {
+          "index": "364",
+          "recipient": "qor188asgc0v9g2ga4ppanf887jjrh6wrqsaanmewl",
+          "recipientEvm": "0x39FB0461Ec2a148Ed421eCd273fa521dF4E1821D",
+          "amountUqor": "500000",
+          "exitProof": [],
+          "chainProof": []
+        }
+      ],
+      "attestationTx": "0x8798c330c4e6a1aa64cd4a0cb50384e23bc7a4eea860ddf53876f39e4bef88db",
+      "submission": {
+        "tx": "23F62A2DB56B4541060B05B2928D3C3184D400237FAD1868F5CABBC36074B2D5",
+        "height": 11435277,
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0x14b6a9b3545881d258f5f6d9115a647bc430828627b28b2e69c69202a8e7d18e",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
       }
     }
   ]
