@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-08T14:10:32.708Z",
+  "updatedAt": "2026-12-08T14:13:21.330Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 74971,
-    "consumed": 74215,
-    "oldestPendingHeight": 11501233
+    "head": 74978,
+    "consumed": 74279,
+    "oldestPendingHeight": 11501864
   },
   "accounts": [
     {
@@ -59425,9 +59425,9 @@
       "submission": {
         "tx": "32B85C00C8A8B565AE853FC42D388AD0DBA6E6D1E263C3C770EFD5CEB2E08E7C",
         "height": 11038709,
-        "signer": null,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": null,
-        "tier": null
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -59445,9 +59445,9 @@
       "submission": {
         "tx": "61C185661A6ADA4DC9561ED985E5E1A9D7BA6CF71A27BFBAB6B44CBFCDAE079F",
         "height": 11038799,
-        "signer": null,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": null,
-        "tier": null
+        "tier": "pqc"
       },
       "pool": null
     },
@@ -93405,6 +93405,26 @@
         "height": 11508784,
         "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
         "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 4665,
+      "status": "submitted",
+      "inboxStart": 74215,
+      "inboxEnd": 74279,
+      "submittedTime": 1796739109,
+      "stateRoot": "0x0f2489d92a58a3cd9cf58a40e0b835fb5dcd0074a5f39e932c2e175f7e78ec64",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "3AC914DF1007061CAB560D034E156716F18BAF10925B031D7E4ECF0B78F3F108",
+        "height": 11508872,
+        "signer": "qor1gydsf0760dumk23gzph45w5y8gltuch8zfn9qf",
+        "pqVerified": null,
         "tier": "pqc"
       },
       "pool": null
