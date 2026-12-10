@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-10T02:35:00.882Z",
+  "generatedAt": "2026-12-10T03:10:49.756Z",
   "batches": 173,
   "receipts": 173,
-  "valid": 169,
+  "valid": 167,
   "rows": [
     {
       "batch": 0,
@@ -18,8 +18,8 @@
     {
       "batch": 1,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "ead59be450d7f0bced9eaf5df81fb0b0372b0e6ce02e145794eee226748fc850",
       "anchorHeight": 10195500,
       "algorithm": "ML-DSA-87",
@@ -28,12 +28,8 @@
     {
       "batch": 2,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "fe31b41d7b01c52356bd03c885860311eaa2ee518902f605dbc636573f8b85ab",
-      "anchorHeight": 10195599,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-2.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 3,
@@ -478,8 +474,8 @@
     {
       "batch": 47,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "ef158d0f3ac9e7e3df569447c13a2ac407c5ddcc837a0c24d6e7a51d0f0ca139",
       "anchorHeight": 10961581,
       "algorithm": "ML-DSA-87",
@@ -928,12 +924,8 @@
     {
       "batch": 92,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "a368f6d423c2e71b060d36c65db985ab1ac03094c0d52533e7ce293e629371eb",
-      "anchorHeight": 11045314,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-92.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 93,
@@ -1228,8 +1220,8 @@
     {
       "batch": 122,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "7eb166184b66ad8f9889325086ba5d99723f5a54ddfe53f97e15537b1bedf7c8",
       "anchorHeight": 11112087,
       "algorithm": "ML-DSA-87",
@@ -1268,8 +1260,8 @@
     {
       "batch": 126,
       "status": "finalized",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "ec6a5f1e82f02b9358d83e152ea81e173eb0b720b9ff338ca5cb8ca8c175f10d",
       "anchorHeight": 11112781,
       "algorithm": "ML-DSA-87",
@@ -1518,20 +1510,32 @@
     {
       "batch": 151,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "527f3893a0da5db690a181349fb8afff090b9035bf53ac52d50a738187d1858b",
+      "anchorHeight": 11145365,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-151.json"
     },
     {
       "batch": 152,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "b8ef62cf97edd16e8bc8e21648400227da03cc310091f01128279f6092789a08",
+      "anchorHeight": 11145857,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-152.json"
     },
     {
       "batch": 153,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "49d92f36aa04a76331ed739026c79443c11ff18bee4a91c158d1ff9c34c4ccbd",
+      "anchorHeight": 11146510,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-153.json"
     },
     {
       "batch": 154,
@@ -1626,8 +1630,8 @@
     {
       "batch": 163,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "4d16349509afac012b5c3f1f8d4e36eba50f9b35529c59b94d0c482550879d37",
       "anchorHeight": 11282136,
       "algorithm": "ML-DSA-87",
