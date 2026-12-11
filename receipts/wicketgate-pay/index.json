@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-11T18:29:24.598Z",
+  "generatedAt": "2026-12-11T18:59:19.389Z",
   "batches": 174,
   "receipts": 174,
-  "valid": 172,
+  "valid": 171,
   "rows": [
     {
       "batch": 0,
@@ -218,8 +218,8 @@
     {
       "batch": 21,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "1d73bd20c093ce48870fdf997e283460fa64f8129662742748a52f7d13b93a9b",
       "anchorHeight": 10580238,
       "algorithm": "ML-DSA-87",
@@ -528,8 +528,8 @@
     {
       "batch": 52,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "98754dccc95e1d92a109ba1d209577dab9c55c344d44854ee805932a1f9738d6",
       "anchorHeight": 10966719,
       "algorithm": "ML-DSA-87",
@@ -1478,8 +1478,8 @@
     {
       "batch": 147,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "0384a0c0e22feb25261c111da7c1c2fd17ee8ea538e9c5541fe021f87943c11c",
       "anchorHeight": 11142190,
       "algorithm": "ML-DSA-87",
@@ -1488,22 +1488,14 @@
     {
       "batch": 148,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "2c9c6000138c5d5a5dc291ffdca1f0abf11001ba9e5ce33c7605d3901d30422d",
-      "anchorHeight": 11142551,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-148.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 149,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "3d475272ea3a741aef0dab17f54b4e8ea32038f3c09453bb40f83a20c65244cb",
-      "anchorHeight": 11142686,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-149.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 150,
