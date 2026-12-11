@@ -1,6 +1,6 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-11T00:10:10.185Z",
+  "generatedAt": "2026-12-11T00:39:36.932Z",
   "batches": 174,
   "receipts": 174,
   "valid": 171,
@@ -258,22 +258,14 @@
     {
       "batch": 25,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "ca7a1348efc0bfc5dd0d4e1c1634f02eb21ae3022eef8b0c2da62f1549dc2541",
-      "anchorHeight": 10632733,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-25.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/25 failed: 429 Too Many Requests"
     },
     {
       "batch": 26,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "ab6fbe0e357c6132b66f3c054ab7278320a25eebf7d8a586f5d7dbd19a2b8bb1",
-      "anchorHeight": 10632814,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-26.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 27,
@@ -458,8 +450,12 @@
     {
       "batch": 45,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/45 failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "d11cbe6b4777d5f92bc4d1c6fc08b7c71420132ffe922731dfe78088edc3ab97",
+      "anchorHeight": 10952076,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-45.json"
     },
     {
       "batch": 46,
@@ -814,8 +810,8 @@
     {
       "batch": 81,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "0f73d42dea1dc556fb5f9d96be4b193065807c80e03b02fe997d136b2a468e62",
       "anchorHeight": 11041124,
       "algorithm": "ML-DSA-87",
@@ -1164,8 +1160,8 @@
     {
       "batch": 116,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "d6fa799cd56b5032719633a6698e5d155db9721200df3e67be3b9be6f733a6b1",
       "anchorHeight": 11077745,
       "algorithm": "ML-DSA-87",
@@ -1644,8 +1640,8 @@
     {
       "batch": 164,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "98cfe769eac3b91555acfdbb3549a0630270211c14c7f18429fdabaec0901e3f",
       "anchorHeight": 11282191,
       "algorithm": "ML-DSA-87",
