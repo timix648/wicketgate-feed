@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-12T15:26:10.761Z",
+  "generatedAt": "2026-12-12T15:59:22.652Z",
   "batches": 175,
   "receipts": 175,
-  "valid": 173,
+  "valid": 167,
   "rows": [
     {
       "batch": 0,
@@ -48,8 +48,8 @@
     {
       "batch": 4,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "f67766edc1c21970249205fe2800cd558ad7e40f9acfa76bca27aa7e8b4cbb62",
       "anchorHeight": 10206699,
       "algorithm": "ML-DSA-87",
@@ -58,12 +58,8 @@
     {
       "batch": 5,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "0a0505db1845df2d35d2a134f199e5c1b800837f8c9c1bb4bca9b5a67a035dfa",
-      "anchorHeight": 10206726,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-5.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 6,
@@ -518,8 +514,8 @@
     {
       "batch": 51,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "edf29b7ec90efd42cb07a7509ecd4fa5cea67b43d569ca38ad8afeffa6497f68",
       "anchorHeight": 10964684,
       "algorithm": "ML-DSA-87",
@@ -768,8 +764,8 @@
     {
       "batch": 76,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "66d9afbdb2ebd81ffecc333a9f7bafc40b68e201abf22d2a59bfe2bb094c790f",
       "anchorHeight": 11036936,
       "algorithm": "ML-DSA-87",
@@ -778,22 +774,14 @@
     {
       "batch": 77,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "24a6e636a76a8958d818e9f46402e2841e53ab29ea7e746d118f7c802f38a685",
-      "anchorHeight": 11036987,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-77.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 78,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "1e260651f77bffe87e16f4481a66ee767742d2956932c6da171ae4e791f03c49",
-      "anchorHeight": 11037918,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-78.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 79,
@@ -1198,8 +1186,8 @@
     {
       "batch": 119,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "410fe98bc226a735f6fcd942bd42aab9c9bc1563cdd96418c98fd234c0782a67",
       "anchorHeight": 11095623,
       "algorithm": "ML-DSA-87",
@@ -1208,12 +1196,8 @@
     {
       "batch": 120,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "94b147e7a51a1106c17f024067e6d251e6a01160d2f635e326894106573a755e",
-      "anchorHeight": 11111193,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-120.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 121,
@@ -1318,8 +1302,8 @@
     {
       "batch": 131,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "a846fc415ebbeab17f0606638cd38d1b33e3e60eded62fd9533c23a9684ba488",
       "anchorHeight": 11129909,
       "algorithm": "ML-DSA-87",
@@ -1588,8 +1572,12 @@
     {
       "batch": 158,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "9c7f5fc80927966c5e9b77959a6729ad88cc6146ef32cc4d4bbd204bdb7fe776",
+      "anchorHeight": 11164885,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-158.json"
     },
     {
       "batch": 159,
