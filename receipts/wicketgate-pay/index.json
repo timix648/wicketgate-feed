@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-12T22:48:08.092Z",
+  "generatedAt": "2026-12-12T23:16:31.229Z",
   "batches": 175,
   "receipts": 175,
-  "valid": 171,
+  "valid": 174,
   "rows": [
     {
       "batch": 0,
@@ -578,8 +578,8 @@
     {
       "batch": 57,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "85a2314125ada3e97e7df78735f84a21725b09ec0251d69a7bda62c8cda4e397",
       "anchorHeight": 10989501,
       "algorithm": "ML-DSA-87",
@@ -658,8 +658,8 @@
     {
       "batch": 65,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "076f6216afa71e439f54f1255b9f9d81d5ebcc40ace7d9df1114b1d0d33ab282",
       "anchorHeight": 11021784,
       "algorithm": "ML-DSA-87",
@@ -1078,8 +1078,8 @@
     {
       "batch": 107,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "01cdc3759b8e1e703597f0679449666af00a34091c2ace6ef4ce550b3a7d8d3e",
       "anchorHeight": 11051972,
       "algorithm": "ML-DSA-87",
@@ -1618,14 +1618,22 @@
     {
       "batch": 161,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/161 failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "a7be3ab615cba058319a4c7d5a264f75255f2fe25b0237d428b3d091153f4747",
+      "anchorHeight": 11168746,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-161.json"
     },
     {
       "batch": 162,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "ab508f0a6d81b6c675682a782e749757c1fe3b62680a40784c6751f738408443",
+      "anchorHeight": 11168926,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-162.json"
     },
     {
       "batch": 163,
