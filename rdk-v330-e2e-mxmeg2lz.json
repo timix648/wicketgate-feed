@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "rollupId": "rdk-v330-e2e-mxmeg2lz",
+  "rollupKey": "0x4ceb8129439843bea964bf96d45a8b5cb052607d6f7b62e4811b32c133d3ac9d",
+  "lane": {
+    "windowSecs": 0,
+    "graceSecs": 0,
+    "feeBps": 0,
+    "quorum": 0,
+    "lockPerWatcherQor": 0,
+    "enabled": false
+  },
+  "updatedAt": "2026-12-13T22:13:50.536Z",
+  "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
+  "mode": "challenge",
+  "reader": "rdk",
+  "inbox": {
+    "head": 5,
+    "consumed": 4,
+    "oldestPendingHeight": 11812416
+  },
+  "accounts": [
+    {
+      "id": "0x5401e3ef8b91c5fb59a28fc3941972720234b13ae748a431f073d6aff4772c17",
+      "balance": "1",
+      "nonce": 0
+    },
+    {
+      "id": "0x6023358463a8ddf73ba806210a01c6a9400f075b2cd7ab14559e26971a6652c5",
+      "balance": "2200000",
+      "nonce": 2
+    },
+    {
+      "id": "0xeb1a44af2658a72b7d5c50f80d522f9f7fb23c55bddda7f5f057f7ba5993c632",
+      "balance": "1500000",
+      "nonce": 0
+    }
+  ],
+  "batches": [
+    {
+      "index": 0,
+      "status": "submitted",
+      "inboxStart": 0,
+      "inboxEnd": 4,
+      "submittedTime": 1797199990,
+      "stateRoot": "0x83274dd8c1e80acbe22bb5fb8bd054f08d5c020ecea632a3b650ffe685f387a7",
+      "withdrawalsRoot": "0x9c6dfd079952bed5852812d8bb6702b7a82b7c9abb5311f88e01a50d36c9e2a5",
+      "verdict": "match",
+      "exitRoot": "0xc960ae3b49fc6bfe5094119cb439946d7aa32ad67b827edaf74878a14c223531",
+      "withdrawals": [
+        {
+          "index": "0",
+          "recipient": "qor1ekyftdz36tndvnmttjexmzpgj48j0mfwk007rp",
+          "recipientEvm": "0xCd8895B451d2E6d64F6b5Cb26D8828954f27ed2E",
+          "amountUqor": "300000",
+          "exitProof": [],
+          "chainProof": []
+        }
+      ],
+      "submission": {
+        "tx": "1E99FA75B9C8929378CDCB3ED3B784522FD53D250B6EA0ABC0C97B2E0FBEA085",
+        "height": 11812410,
+        "signer": "qor1ekyftdz36tndvnmttjexmzpgj48j0mfwk007rp",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    },
+    {
+      "index": 1,
+      "status": "rejected",
+      "inboxStart": 4,
+      "inboxEnd": 5,
+      "submittedTime": 1797200008,
+      "stateRoot": "0x1afc100b88ad4f51ca123989926a44a037002dc0310702c9f003b2ab9a9fe7d7",
+      "withdrawalsRoot": "0x",
+      "verdict": "rejected-on-chain",
+      "reason": "rejected by a fraud proof; its inbox range was rolled back",
+      "submission": {
+        "tx": "949BAA56E0C077AFB648E97D6148DDD902DBB279A619CE4F81E0516F7EA4B37F",
+        "height": 11812422,
+        "signer": "qor1ekyftdz36tndvnmttjexmzpgj48j0mfwk007rp",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    }
+  ]
+}
