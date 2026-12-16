@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-16T00:53:34.728Z",
-  "batches": 176,
-  "receipts": 176,
-  "valid": 173,
+  "generatedAt": "2026-12-16T01:29:20.210Z",
+  "batches": 177,
+  "receipts": 177,
+  "valid": 171,
   "rows": [
     {
       "batch": 0,
@@ -428,8 +428,8 @@
     {
       "batch": 42,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "9a36ff9a07b8e5030290e88af1e49c5d0f8d8544326c7284d2eee48b318c1f81",
       "anchorHeight": 10932723,
       "algorithm": "ML-DSA-87",
@@ -468,8 +468,8 @@
     {
       "batch": 46,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "54eaa51f369f9740967af23bcc9ae1ac4e8a0e4ab8017e5da76a2f3c52f1462a",
       "anchorHeight": 10961487,
       "algorithm": "ML-DSA-87",
@@ -478,22 +478,14 @@
     {
       "batch": 47,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "ef158d0f3ac9e7e3df569447c13a2ac407c5ddcc837a0c24d6e7a51d0f0ca139",
-      "anchorHeight": 10961581,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-47.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 48,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "27a35654986139d961a13ffeb940793b30b8b2ea790f7a98093dfc0fa3b7a65e",
-      "anchorHeight": 10962898,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-48.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 49,
@@ -798,8 +790,12 @@
     {
       "batch": 79,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "abe7ba8645f808721f0e1f9f047a812c3c323dd0424797404e247dbd14056c2e",
+      "anchorHeight": 11040943,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-79.json"
     },
     {
       "batch": 80,
@@ -994,8 +990,8 @@
     {
       "batch": 99,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "1921f821caa395cab74f0450c9cd2ecfa9b28db81fd40029c12117f6b4ae57b5",
       "anchorHeight": 11046351,
       "algorithm": "ML-DSA-87",
@@ -1114,8 +1110,8 @@
     {
       "batch": 111,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "de6c84a4d1160c79dd1742e53b0ee27c61c66c3fb05b3bff6a622bca219c86f5",
       "anchorHeight": 11075204,
       "algorithm": "ML-DSA-87",
@@ -1354,8 +1350,8 @@
     {
       "batch": 135,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "a9826340cda95ed067fa3e992ce9f7022883ccaa44eb27bc2a9462f4bd96c530",
       "anchorHeight": 11135601,
       "algorithm": "ML-DSA-87",
@@ -1654,12 +1650,8 @@
     {
       "batch": 165,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "8c82a8146088e948ea5799a8f22851b20ab9ded8e3c8b38e60b5189779e68c25",
-      "anchorHeight": 11282372,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-165.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/165 failed: 429 Too Many Requests"
     },
     {
       "batch": 166,
@@ -1760,6 +1752,16 @@
       "anchorHeight": 11819029,
       "algorithm": "ML-DSA-87",
       "file": "batch-175.json"
+    },
+    {
+      "batch": 176,
+      "status": "submitted",
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "3ed7948e9edc59196ec5309ab6742dd3d5bebb6b8045f8fab02e6f4819d23340",
+      "anchorHeight": 11932660,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-176.json"
     }
   ]
 }
