@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-16T22:28:40.293Z",
+  "generatedAt": "2026-12-16T22:57:57.714Z",
   "batches": 177,
   "receipts": 177,
-  "valid": 173,
+  "valid": 175,
   "rows": [
     {
       "batch": 0,
@@ -88,8 +88,8 @@
     {
       "batch": 8,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "711c086ea02e0a336d75c74ab40f48d295eb5a58f14e2fd367900839ed40134a",
       "anchorHeight": 10207600,
       "algorithm": "ML-DSA-87",
@@ -218,8 +218,8 @@
     {
       "batch": 21,
       "status": "finalized",
-      "valid": false,
-      "checks": "1/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "1d73bd20c093ce48870fdf997e283460fa64f8129662742748a52f7d13b93a9b",
       "anchorHeight": 10580238,
       "algorithm": "ML-DSA-87",
@@ -678,8 +678,8 @@
     {
       "batch": 67,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "c9ecaf07cf4951b3282f7505da50b121a94dcf1f6d8add6bc7b1fbca0ce92ed4",
       "anchorHeight": 11025633,
       "algorithm": "ML-DSA-87",
@@ -1438,14 +1438,22 @@
     {
       "batch": 143,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "2a8b74a9150d596e9cdbea558925472796e8a404d64f000ffddb99ee800e53d6",
+      "anchorHeight": 11141043,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-143.json"
     },
     {
       "batch": 144,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "b45db5980e2547ac9cd635b03b6d9ba1f5a35572afe092bf03721158a9c1d0ba",
+      "anchorHeight": 11141137,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-144.json"
     },
     {
       "batch": 145,
@@ -1630,8 +1638,8 @@
     {
       "batch": 163,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "4d16349509afac012b5c3f1f8d4e36eba50f9b35529c59b94d0c482550879d37",
       "anchorHeight": 11282136,
       "algorithm": "ML-DSA-87",
