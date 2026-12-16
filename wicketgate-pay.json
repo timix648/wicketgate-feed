@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 50,
     "enabled": true
   },
-  "updatedAt": "2026-12-16T01:02:05.529Z",
+  "updatedAt": "2026-12-16T01:04:40.847Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 777,
+    "head": 778,
     "consumed": 777,
-    "oldestPendingHeight": null
+    "oldestPendingHeight": 11932630
   },
   "accounts": [
     {
@@ -357,7 +357,7 @@
     },
     {
       "id": "0x365941e28df60f6fa76a8070c4898b167a893c551cec1a20c386ac59c44447e7",
-      "balance": "6000000",
+      "balance": "6010000",
       "nonce": 0
     },
     {
@@ -937,8 +937,8 @@
     },
     {
       "id": "0x9554c942c01410544f113297d9f0ec6ce18fa426d925a89c71e77021e7792bbd",
-      "balance": "72494000",
-      "nonce": 108
+      "balance": "72484000",
+      "nonce": 109
     },
     {
       "id": "0x958c5c06136702d42e0359d710428db3f41ce8a33a5da42ddb83e2c87f365c23",
@@ -13311,6 +13311,37 @@
       },
       "pool": {
         "batchKey": "0x5284e34a900ab1000fcfea53c980765c9d921f5a051dfbf7597deff734d2195a",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
+      }
+    },
+    {
+      "index": 176,
+      "status": "submitted",
+      "inboxStart": 777,
+      "inboxEnd": 778,
+      "submittedTime": 1797383054,
+      "stateRoot": "0x3ed7948e9edc59196ec5309ab6742dd3d5bebb6b8045f8fab02e6f4819d23340",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "attestationTx": "not-needed: no withdrawals to exit",
+      "submission": {
+        "tx": "5F119F5309EE435D5380602654484554E0512ED8CF9E2E4648665247D0029FA2",
+        "height": 11932660,
+        "signer": "qor16087dpc985wvk6hlsl2x8p0kyumz394q0lvm6k",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0x9ec9b95b00ee69ba43eed1ba36bff38a34b58398ffba8f692fc3c320d097e31c",
         "confirmed": false,
         "confirmedAt": null,
         "contested": false,
