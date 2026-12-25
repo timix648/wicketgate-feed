@@ -10,20 +10,20 @@
     "lockPerWatcherQor": 20,
     "enabled": true
   },
-  "updatedAt": "2026-12-25T09:00:14.539Z",
+  "updatedAt": "2026-12-25T09:02:11.575Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
-    "head": 162,
-    "consumed": 162,
+    "head": 163,
+    "consumed": 163,
     "oldestPendingHeight": null
   },
   "accounts": [
     {
       "id": "0x212853123b50c98f13f20179b536f8a265a89d26c23b76d284242fe6d261360b",
-      "balance": "900000",
-      "nonce": 18
+      "balance": "890000",
+      "nonce": 19
     },
     {
       "id": "0x28c652079c26607560f41a47411c2e62f33f30487a6ca2153871f5f01031aa6b",
@@ -47,7 +47,7 @@
     },
     {
       "id": "0x6b6c0bea5e3bfbf32e6312de5c4648dd853570ac134ece008bd6d919b88dc70e",
-      "balance": "550000",
+      "balance": "560000",
       "nonce": 12
     },
     {
@@ -4119,6 +4119,37 @@
       },
       "pool": {
         "batchKey": "0x8eca5508e3cdebc3f23699b9495e85b28a3441ff964e84ba8c6a5a797c70b0ad",
+        "confirmed": false,
+        "confirmedAt": null,
+        "contested": false,
+        "released": false,
+        "openAdvances": 0,
+        "coverQor": 0,
+        "advancedQor": 0,
+        "watchers": []
+      }
+    },
+    {
+      "index": 121,
+      "status": "submitted",
+      "inboxStart": 162,
+      "inboxEnd": 163,
+      "submittedTime": 1798189310,
+      "stateRoot": "0x43697e8df05cdca14ffded134292695f05bc55e65004c0db6f4799acdec3de31",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "attestationTx": "not-needed: no withdrawals to exit",
+      "submission": {
+        "tx": "E84196105BB81E6FAAA6865127094ACD815D97B310B2293429FF489112D2006F",
+        "height": 12459097,
+        "signer": "qor1z6m6kshavs5zjvd3tz0nu9tjpde5p7w83mj90s",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": {
+        "batchKey": "0x3d96c3c2b9e7f2461dfe3e4d2eb084d77a6badbf4c02c1bca3e8822df8b2e3bc",
         "confirmed": false,
         "confirmedAt": null,
         "contested": false,
