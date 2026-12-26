@@ -1,21 +1,29 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-26T11:27:23.335Z",
+  "generatedAt": "2026-12-26T11:54:00.134Z",
   "batches": 181,
   "receipts": 181,
-  "valid": 174,
+  "valid": 179,
   "rows": [
     {
       "batch": 0,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/multilayer/v1/anchors/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "07f5775eeac55a01b3c0cd01887c9faccce37af2c0607d2aad0af1557bb390ad",
+      "anchorHeight": 10195387,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-0.json"
     },
     {
       "batch": 1,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "ead59be450d7f0bced9eaf5df81fb0b0372b0e6ce02e145794eee226748fc850",
+      "anchorHeight": 10195500,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-1.json"
     },
     {
       "batch": 2,
@@ -150,8 +158,8 @@
     {
       "batch": 15,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "6e1a23a26edb8ad84ac4c9828c6ed2bfdc288ee53f5b72cb72f6fd70999711a5",
       "anchorHeight": 10392999,
       "algorithm": "ML-DSA-87",
@@ -310,8 +318,8 @@
     {
       "batch": 31,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "d55ac7b0bf2b1996e901b72d583017d7d35bfdea2393eae3879e5e757bae8d27",
       "anchorHeight": 10759408,
       "algorithm": "ML-DSA-87",
@@ -660,8 +668,8 @@
     {
       "batch": 66,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "9b12ff544c0f9a17c727ee03afc7726634b4f2803bfc68b31d8fb5e73656d025",
       "anchorHeight": 11025232,
       "algorithm": "ML-DSA-87",
@@ -890,8 +898,12 @@
     {
       "batch": 89,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/multilayer/v1/anchors/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "0aaf96a366580d84a874c8513fd8e1e325e4f44de7eeec59e59a7900de7bedc2",
+      "anchorHeight": 11043351,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-89.json"
     },
     {
       "batch": 90,
@@ -1076,8 +1088,12 @@
     {
       "batch": 108,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/multilayer/v1/anchors/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "29fe808bb5bd59a77174cd1255c203083925c09690746c4acd985b5075dcfe18",
+      "anchorHeight": 11053969,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-108.json"
     },
     {
       "batch": 109,
@@ -1302,8 +1318,8 @@
     {
       "batch": 131,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "3/6",
       "stateRoot": "a846fc415ebbeab17f0606638cd38d1b33e3e60eded62fd9533c23a9684ba488",
       "anchorHeight": 11129909,
       "algorithm": "ML-DSA-87",
@@ -1392,8 +1408,8 @@
     {
       "batch": 140,
       "status": "finalized",
-      "valid": false,
-      "checks": "2/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "c607db617995b2357c62a856adfc7f515d68cfb2cdeb68f1bd0410aadbdc6c65",
       "anchorHeight": 11140041,
       "algorithm": "ML-DSA-87",
