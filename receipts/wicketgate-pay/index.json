@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-27T10:02:31.203Z",
+  "generatedAt": "2026-12-27T10:41:48.068Z",
   "batches": 181,
   "receipts": 181,
-  "valid": 180,
+  "valid": 177,
   "rows": [
     {
       "batch": 0,
@@ -278,12 +278,8 @@
     {
       "batch": 27,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "1cab71f7da8064eaefe63ddaded80b58745974b1701e873cc2d5654d90222e7f",
-      "anchorHeight": 10632879,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-27.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/batch/wicketgate-pay/27 failed: 429 Too Many Requests"
     },
     {
       "batch": 28,
@@ -468,8 +464,8 @@
     {
       "batch": 46,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "54eaa51f369f9740967af23bcc9ae1ac4e8a0e4ab8017e5da76a2f3c52f1462a",
       "anchorHeight": 10961487,
       "algorithm": "ML-DSA-87",
@@ -578,12 +574,8 @@
     {
       "batch": 57,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "85a2314125ada3e97e7df78735f84a21725b09ec0251d69a7bda62c8cda4e397",
-      "anchorHeight": 10989501,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-57.json"
+      "valid": false,
+      "error": "terminated"
     },
     {
       "batch": 58,
@@ -718,8 +710,8 @@
     {
       "batch": 71,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "2/6",
       "stateRoot": "be004cfb4a80006974980efaf1eeb4f577ab2f388b2a9462ab2db405d06474b3",
       "anchorHeight": 11034404,
       "algorithm": "ML-DSA-87",
@@ -1048,8 +1040,12 @@
     {
       "batch": 104,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "4be2f4d06b5c41acfa773f1b0ce3dc92aa21546136d199c3b724ddba3356ad89",
+      "anchorHeight": 11049859,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-104.json"
     },
     {
       "batch": 105,
