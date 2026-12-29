@@ -1,8 +1,17 @@
 {
- "updatedAt": "2026-12-29T17:43:19.320Z",
+ "updatedAt": "2026-12-29T18:16:33.189Z",
  "pool": "0x6fd5FF4B65Daa67552140c832619164544501F54",
  "capPerRollupQor": 4,
  "rollups": {
+  "arus-1": {
+   "rollupId": "arus-1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 1103494,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 18392 min ago: not live enough to vouch for"
+  },
   "augury-oracle": {
    "rollupId": "augury-oracle",
    "ours": false,
@@ -10,59 +19,113 @@
    "ready": false,
    "reason": "no batches seen yet"
   },
+  "bergwacht-1": {
+   "rollupId": "bergwacht-1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 2321437,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 38691 min ago: not live enough to vouch for"
+  },
+  "bront-1": {
+   "rollupId": "bront-1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 2208943,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 36816 min ago: not live enough to vouch for"
+  },
+  "coherence-diana": {
+   "rollupId": "coherence-diana",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 2409206,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 40153 min ago: not live enough to vouch for"
+  },
   "exit-kit-diana": {
    "rollupId": "exit-kit-diana",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2721286,
+   "lastBatchAgoS": 2723285,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 45355 min ago: not live enough to vouch for"
+   "reason": "last batch 45388 min ago: not live enough to vouch for"
+  },
+  "kazashi-1": {
+   "rollupId": "kazashi-1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 2325164,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 38753 min ago: not live enough to vouch for"
+  },
+  "kimi-live-v330-r1": {
+   "rollupId": "kimi-live-v330-r1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 1436384,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 23940 min ago: not live enough to vouch for"
   },
   "lazarus-1": {
    "rollupId": "lazarus-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2368572,
+   "lastBatchAgoS": 2370571,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 39476 min ago: not live enough to vouch for"
+   "reason": "last batch 39510 min ago: not live enough to vouch for"
   },
   "ledgerpump": {
    "rollupId": "ledgerpump",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 3114257,
+   "lastBatchAgoS": 3116256,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 51904 min ago: not live enough to vouch for"
+   "reason": "last batch 51938 min ago: not live enough to vouch for"
   },
   "qday-w4-zvtdw": {
    "rollupId": "qday-w4-zvtdw",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2759734,
+   "lastBatchAgoS": 2761733,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 45996 min ago: not live enough to vouch for"
+   "reason": "last batch 46029 min ago: not live enough to vouch for"
   },
   "qorva-l2": {
    "rollupId": "qorva-l2",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2404429,
+   "lastBatchAgoS": 2406428,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 40074 min ago: not live enough to vouch for"
+   "reason": "last batch 40107 min ago: not live enough to vouch for"
   },
   "quill-ledger-1": {
    "rollupId": "quill-ledger-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 1919465,
+   "lastBatchAgoS": 1921464,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 31991 min ago: not live enough to vouch for"
+   "reason": "last batch 32024 min ago: not live enough to vouch for"
+  },
+  "rdk-v0100-e2e-mxwfaxb2": {
+   "rollupId": "rdk-v0100-e2e-mxwfaxb2",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 762106,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 12702 min ago: not live enough to vouch for"
   },
   "rdk-v328-e2e-mwd5v89d": {
    "rollupId": "rdk-v328-e2e-mwd5v89d",
@@ -71,86 +134,104 @@
    "ready": true,
    "reason": "we batch this rollup ourselves"
   },
+  "rdk-v330-e2e-mxmeg2lz": {
+   "rollupId": "rdk-v330-e2e-mxmeg2lz",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 1368185,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 22803 min ago: not live enough to vouch for"
+  },
   "sdiqt-1": {
    "rollupId": "sdiqt-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 434319,
+   "lastBatchAgoS": 436318,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 7239 min ago: not live enough to vouch for"
+   "reason": "last batch 7272 min ago: not live enough to vouch for"
   },
   "sealed-scouts-1": {
    "rollupId": "sealed-scouts-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 1825386,
+   "lastBatchAgoS": 1827383,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 30423 min ago: not live enough to vouch for"
+   "reason": "last batch 30456 min ago: not live enough to vouch for"
   },
   "setoff-1": {
    "rollupId": "setoff-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 538250,
+   "lastBatchAgoS": 540245,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 8971 min ago: not live enough to vouch for"
+   "reason": "last batch 9004 min ago: not live enough to vouch for"
   },
   "skyproof-1": {
    "rollupId": "skyproof-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2339190,
+   "lastBatchAgoS": 2341185,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 38986 min ago: not live enough to vouch for"
+   "reason": "last batch 39020 min ago: not live enough to vouch for"
   },
   "tree-rings": {
    "rollupId": "tree-rings",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2943583,
+   "lastBatchAgoS": 2945578,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 49060 min ago: not live enough to vouch for"
+   "reason": "last batch 49093 min ago: not live enough to vouch for"
+  },
+  "turnstile-1": {
+   "rollupId": "turnstile-1",
+   "ours": false,
+   "challengeWindowSec": 3600,
+   "lastBatchAgoS": 2302163,
+   "batches24h": 0,
+   "ready": false,
+   "reason": "last batch 38369 min ago: not live enough to vouch for"
   },
   "veil-pay-1": {
    "rollupId": "veil-pay-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 3297096,
+   "lastBatchAgoS": 3299090,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 54952 min ago: not live enough to vouch for"
+   "reason": "last batch 54985 min ago: not live enough to vouch for"
   },
   "veilbooks-rail": {
    "rollupId": "veilbooks-rail",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2793411,
+   "lastBatchAgoS": 2795405,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 46557 min ago: not live enough to vouch for"
+   "reason": "last batch 46590 min ago: not live enough to vouch for"
   },
   "vigil-1": {
    "rollupId": "vigil-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2813274,
+   "lastBatchAgoS": 2815268,
    "batches24h": 0,
    "ready": false,
-   "reason": "last batch 46888 min ago: not live enough to vouch for"
+   "reason": "last batch 46921 min ago: not live enough to vouch for"
   },
   "vigil-pay-1": {
    "rollupId": "vigil-pay-1",
    "ours": false,
    "challengeWindowSec": 3600,
-   "lastBatchAgoS": 31230,
+   "lastBatchAgoS": 33224,
    "batches24h": 1,
    "ready": false,
-   "reason": "last batch 521 min ago: not live enough to vouch for"
+   "reason": "last batch 554 min ago: not live enough to vouch for"
   },
   "wicketgate-pay": {
    "rollupId": "wicketgate-pay",
@@ -158,87 +239,6 @@
    "challengeWindowSec": 3600,
    "ready": true,
    "reason": "we batch this rollup ourselves"
-  },
-  "coherence-diana": {
-   "rollupId": "coherence-diana",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2407207,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 40120 min ago: not live enough to vouch for"
-  },
-  "bront-1": {
-   "rollupId": "bront-1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2206944,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 36782 min ago: not live enough to vouch for"
-  },
-  "bergwacht-1": {
-   "rollupId": "bergwacht-1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2319438,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 38657 min ago: not live enough to vouch for"
-  },
-  "turnstile-1": {
-   "rollupId": "turnstile-1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2300169,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 38336 min ago: not live enough to vouch for"
-  },
-  "arus-1": {
-   "rollupId": "arus-1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 1101495,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 18358 min ago: not live enough to vouch for"
-  },
-  "kazashi-1": {
-   "rollupId": "kazashi-1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 2323165,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 38719 min ago: not live enough to vouch for"
-  },
-  "kimi-live-v330-r1": {
-   "rollupId": "kimi-live-v330-r1",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 1434385,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 23906 min ago: not live enough to vouch for"
-  },
-  "rdk-v330-e2e-mxmeg2lz": {
-   "rollupId": "rdk-v330-e2e-mxmeg2lz",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 1366186,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 22770 min ago: not live enough to vouch for"
-  },
-  "rdk-v0100-e2e-mxwfaxb2": {
-   "rollupId": "rdk-v0100-e2e-mxwfaxb2",
-   "ours": false,
-   "challengeWindowSec": 3600,
-   "lastBatchAgoS": 760107,
-   "batches24h": 0,
-   "ready": false,
-   "reason": "last batch 12668 min ago: not live enough to vouch for"
   }
  }
 }
