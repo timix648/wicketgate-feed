@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-29T19:57:45.111Z",
+  "generatedAt": "2026-12-29T20:30:19.347Z",
   "batches": 182,
   "receipts": 182,
-  "valid": 178,
+  "valid": 181,
   "rows": [
     {
       "batch": 0,
@@ -398,8 +398,8 @@
     {
       "batch": 39,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "233a285d43c1319e98efe9c115500c5eaff0f177cc731cf027f9582ae70eb701",
       "anchorHeight": 10805810,
       "algorithm": "ML-DSA-87",
@@ -408,8 +408,12 @@
     {
       "batch": 40,
       "status": "finalized",
-      "valid": false,
-      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "8575185a787bcfaeb4be179a22b35265d015015736656f7f9ab32355b06b73b8",
+      "anchorHeight": 10808669,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-40.json"
     },
     {
       "batch": 41,
@@ -1244,8 +1248,12 @@
     {
       "batch": 124,
       "status": "finalized",
-      "valid": false,
-      "error": "terminated"
+      "valid": true,
+      "checks": "6/6",
+      "stateRoot": "bba0ebe2e1c20639f1d865dbb2efe418148f4bdd8a4e5456158d2cffabb9c723",
+      "anchorHeight": 11112395,
+      "algorithm": "ML-DSA-87",
+      "file": "batch-124.json"
     },
     {
       "batch": 125,
@@ -1490,8 +1498,8 @@
     {
       "batch": 149,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "1/6",
       "stateRoot": "3d475272ea3a741aef0dab17f54b4e8ea32038f3c09453bb40f83a20c65244cb",
       "anchorHeight": 11142686,
       "algorithm": "ML-DSA-87",
@@ -1670,8 +1678,8 @@
     {
       "batch": 167,
       "status": "finalized",
-      "valid": false,
-      "checks": "3/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "d9a6f9241d20162b128d52dede85c4930fff96bfbf5195123cef3a23a7c4d928",
       "anchorHeight": 11433238,
       "algorithm": "ML-DSA-87",
