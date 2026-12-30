@@ -1,9 +1,9 @@
 {
   "rollupId": "wicketgate-pay",
-  "generatedAt": "2026-12-30T12:17:21.999Z",
+  "generatedAt": "2026-12-30T12:49:06.125Z",
   "batches": 182,
   "receipts": 182,
-  "valid": 180,
+  "valid": 179,
   "rows": [
     {
       "batch": 0,
@@ -858,8 +858,8 @@
     {
       "batch": 85,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "5c2804de358c79441708b81017881e20e0869a8f82ab4417070237620bef8afe",
       "anchorHeight": 11041731,
       "algorithm": "ML-DSA-87",
@@ -1278,12 +1278,8 @@
     {
       "batch": 127,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
-      "stateRoot": "8b8d14e5dfc89d3735c5b4ea79101655c2dc1bde55119ddfe0fc79b414e5b00b",
-      "anchorHeight": 11113070,
-      "algorithm": "ML-DSA-87",
-      "file": "batch-127.json"
+      "valid": false,
+      "error": "REST GET /qorechain/rdk/v1/rollup/wicketgate-pay failed: 429 Too Many Requests"
     },
     {
       "batch": 128,
@@ -1438,8 +1434,8 @@
     {
       "batch": 143,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "2a8b74a9150d596e9cdbea558925472796e8a404d64f000ffddb99ee800e53d6",
       "anchorHeight": 11141043,
       "algorithm": "ML-DSA-87",
@@ -1678,8 +1674,8 @@
     {
       "batch": 167,
       "status": "finalized",
-      "valid": true,
-      "checks": "6/6",
+      "valid": false,
+      "checks": "0/6",
       "stateRoot": "d9a6f9241d20162b128d52dede85c4930fff96bfbf5195123cef3a23a7c4d928",
       "anchorHeight": 11433238,
       "algorithm": "ML-DSA-87",
@@ -1698,8 +1694,8 @@
     {
       "batch": 169,
       "status": "finalized",
-      "valid": false,
-      "checks": "0/6",
+      "valid": true,
+      "checks": "6/6",
       "stateRoot": "1469a20741d00f60a96c9aad8885fc8aa6f81b1c38024b59304f4cb2807ba44b",
       "anchorHeight": 11438428,
       "algorithm": "ML-DSA-87",
