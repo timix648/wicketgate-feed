@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2026-12-31T00:35:51.164Z",
+  "updatedAt": "2026-12-31T00:38:52.515Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -97,6 +97,25 @@
           "tier": "pqc"
         }
       ],
+      "pool": null
+    },
+    {
+      "index": 2,
+      "status": "rejected",
+      "inboxStart": 3,
+      "inboxEnd": 4,
+      "submittedTime": 1798677484,
+      "stateRoot": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "withdrawalsRoot": "0x",
+      "verdict": "rejected-on-chain",
+      "reason": "rejected by a fraud proof; its inbox range was rolled back",
+      "submission": {
+        "tx": "CE354F5C5F93164AB9922D002C9CBE450443E6A563040BFB713F123B7E74B35A",
+        "height": 12780998,
+        "signer": "qor1emg6lzjyp98kplp49lltaaunv8vusq0vguadue",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
       "pool": null
     }
   ]
