@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "rollupId": "lanegb-1",
+  "rollupKey": "0x98df0cd3878121ff83049ef57ea2a9df9f5c935f116d5a833ae24b3de137150f",
+  "lane": {
+    "windowSecs": 0,
+    "graceSecs": 0,
+    "feeBps": 0,
+    "quorum": 0,
+    "lockPerWatcherQor": 0,
+    "enabled": false
+  },
+  "updatedAt": "2027-01-01T04:22:17.385Z",
+  "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
+  "mode": "challenge",
+  "reader": "rdk",
+  "inbox": {
+    "head": 1,
+    "consumed": 1,
+    "oldestPendingHeight": null
+  },
+  "accounts": [
+    {
+      "id": "0x000000000000000000000000000000000000000000000000000000000000beef",
+      "balance": "1000000",
+      "nonce": 0
+    }
+  ],
+  "batches": [
+    {
+      "index": 0,
+      "status": "submitted",
+      "inboxStart": 0,
+      "inboxEnd": 1,
+      "submittedTime": 1798777198,
+      "stateRoot": "0x9a719c0b076af4081f51dd0ed2967dd74cec7cfacb70eb217d8f4034c4c3e601",
+      "withdrawalsRoot": "0x",
+      "verdict": "match",
+      "exitRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "withdrawals": [],
+      "submission": {
+        "tx": "1D5948226C6AD5C0677743F6B1AD08B86B376F64C87FDCE3FF21484AAD3B7CE6",
+        "height": 12845449,
+        "signer": "qor1emg6lzjyp98kplp49lltaaunv8vusq0vguadue",
+        "pqVerified": true,
+        "tier": "pqc"
+      },
+      "pool": null
+    }
+  ]
+}
