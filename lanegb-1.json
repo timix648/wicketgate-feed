@@ -10,14 +10,14 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2027-01-01T11:53:10.422Z",
+  "updatedAt": "2027-01-01T11:56:34.857Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
   "inbox": {
     "head": 2,
-    "consumed": 2,
-    "oldestPendingHeight": null
+    "consumed": 1,
+    "oldestPendingHeight": 12845548
   },
   "accounts": [
     {
@@ -49,15 +49,14 @@
     },
     {
       "index": 1,
-      "status": "submitted",
+      "status": "rejected",
       "inboxStart": 1,
       "inboxEnd": 2,
       "submittedTime": 1798801990,
       "stateRoot": "0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
       "withdrawalsRoot": "0x02ee552c52c50c4a3d37cfa8b5c2778df377d504708a509eb0317929d8040f3e",
-      "verdict": "mismatch",
-      "reason": "state root differs from re-execution",
-      "challengeTx": "sent",
+      "verdict": "rejected-on-chain",
+      "reason": "rejected by a fraud proof; its inbox range was rolled back",
       "submission": {
         "tx": "89BC74B4FFEA465877A278CEE216B6BE948C48DFC0664EAA45B58B7385B4F002",
         "height": 12861449,
