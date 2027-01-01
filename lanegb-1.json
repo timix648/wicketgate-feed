@@ -10,7 +10,7 @@
     "lockPerWatcherQor": 0,
     "enabled": false
   },
-  "updatedAt": "2027-01-01T10:56:01.800Z",
+  "updatedAt": "2027-01-01T10:58:06.057Z",
   "watcher": "0xe754DfBe7C4C4061D089B8e262f6F4C36e563bC0",
   "mode": "challenge",
   "reader": "rdk",
@@ -52,18 +52,27 @@
       "status": "rejected",
       "inboxStart": 1,
       "inboxEnd": 2,
-      "submittedTime": 1798777438,
+      "submittedTime": 1798801075,
       "stateRoot": "0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
-      "withdrawalsRoot": "0x",
+      "withdrawalsRoot": "0x02ee552c52c50c4a3d37cfa8b5c2778df377d504708a509eb0317929d8040f3e",
       "verdict": "rejected-on-chain",
       "reason": "rejected by a fraud proof; its inbox range was rolled back",
       "submission": {
-        "tx": "B999F69CFBAA96349E648FD66724C068EF981C2D1506C2B93FDC51CD122CEBDD",
-        "height": 12845605,
+        "tx": "0010E4576AC6C4E3F1B9204AD314D67CD3C2EF5B566E581F97C048367E50A2FA",
+        "height": 12860860,
         "signer": "qor1emg6lzjyp98kplp49lltaaunv8vusq0vguadue",
         "pqVerified": true,
         "tier": "pqc"
       },
+      "replacedSubmissions": [
+        {
+          "tx": "B999F69CFBAA96349E648FD66724C068EF981C2D1506C2B93FDC51CD122CEBDD",
+          "height": 12845605,
+          "signer": "qor1emg6lzjyp98kplp49lltaaunv8vusq0vguadue",
+          "pqVerified": true,
+          "tier": "pqc"
+        }
+      ],
       "pool": null
     }
   ]
